@@ -126,7 +126,7 @@ def main(argv: list[str] | None = None) -> int:
         print("every position is reachable by a flexible linker; there is nothing to specify")
         report = {"site": args.site, "targets": [], "note": "no unreachable positions"}
         args.out.parent.mkdir(parents=True, exist_ok=True)
-        args.out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+        args.out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8", newline="\n")
         return 0
 
     rng = np.random.default_rng(assigned.sampling.get("seed", 0))
@@ -178,7 +178,7 @@ def main(argv: list[str] | None = None) -> int:
         "specifications": rows,
     }
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as handle:
+    with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(report, handle, indent=2)
         handle.write("\n")
     return 0

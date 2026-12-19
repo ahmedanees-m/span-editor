@@ -1,0 +1,2343 @@
+{
+  "tolerance": 1,
+  "defaults": {
+    "strand_persistence": 22.0,
+    "nucleotide_rise": 6.3,
+    "coordinate_tolerance": 0.0,
+    "surface_distance": 0.0,
+    "anchor_jitter": 0.0
+  },
+  "sweeps": {
+    "strand_persistence": [
+      null,
+      8.0,
+      14.0,
+      30.0,
+      40.0
+    ],
+    "nucleotide_rise": [
+      null,
+      5.9,
+      6.6,
+      7.0
+    ],
+    "coordinate_tolerance": [
+      null,
+      48.0,
+      96.0
+    ],
+    "surface_distance": [
+      null,
+      8.0,
+      14.0,
+      20.0
+    ],
+    "anchor_jitter": [
+      null,
+      1.0,
+      2.0,
+      3.0
+    ]
+  },
+  "settings": [
+    {
+      "dial": "configured",
+      "value": NaN,
+      "is_default": true,
+      "slot": 0
+    },
+    {
+      "dial": "strand_persistence",
+      "value": 8.0,
+      "is_default": false,
+      "slot": 1
+    },
+    {
+      "dial": "strand_persistence",
+      "value": 14.0,
+      "is_default": false,
+      "slot": 2
+    },
+    {
+      "dial": "strand_persistence",
+      "value": 30.0,
+      "is_default": false,
+      "slot": 3
+    },
+    {
+      "dial": "strand_persistence",
+      "value": 40.0,
+      "is_default": false,
+      "slot": 4
+    },
+    {
+      "dial": "nucleotide_rise",
+      "value": 5.9,
+      "is_default": false,
+      "slot": 5
+    },
+    {
+      "dial": "nucleotide_rise",
+      "value": 6.6,
+      "is_default": false,
+      "slot": 6
+    },
+    {
+      "dial": "nucleotide_rise",
+      "value": 7.0,
+      "is_default": false,
+      "slot": 7
+    },
+    {
+      "dial": "coordinate_tolerance",
+      "value": 48.0,
+      "is_default": false,
+      "slot": 8
+    },
+    {
+      "dial": "coordinate_tolerance",
+      "value": 96.0,
+      "is_default": false,
+      "slot": 9
+    },
+    {
+      "dial": "surface_distance",
+      "value": 8.0,
+      "is_default": false,
+      "slot": 10
+    },
+    {
+      "dial": "surface_distance",
+      "value": 14.0,
+      "is_default": false,
+      "slot": 11
+    },
+    {
+      "dial": "surface_distance",
+      "value": 20.0,
+      "is_default": false,
+      "slot": 12
+    },
+    {
+      "dial": "anchor_jitter",
+      "value": 1.0,
+      "is_default": false,
+      "slot": 13
+    },
+    {
+      "dial": "anchor_jitter",
+      "value": 2.0,
+      "is_default": false,
+      "slot": 14
+    },
+    {
+      "dial": "anchor_jitter",
+      "value": 3.0,
+      "is_default": false,
+      "slot": 15
+    }
+  ],
+  "runs": [
+    {
+      "dial": "configured",
+      "value": NaN,
+      "is_default": true,
+      "slot": 0,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.5384615384615384,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            6,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 7,
+          "window": [
+            5,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "strand_persistence",
+      "value": 8.0,
+      "is_default": false,
+      "slot": 1,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.3076923076923077,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 4,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 4,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            7,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            9,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "strand_persistence",
+      "value": 14.0,
+      "is_default": false,
+      "slot": 2,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.38461538461538464,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 4,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 4,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            7,
+            12
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 9,
+          "window": [
+            6,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            9,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "strand_persistence",
+      "value": 30.0,
+      "is_default": false,
+      "slot": 3,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.6153846153846154,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            9
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 9,
+          "window": [
+            6,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 7,
+          "window": [
+            5,
+            9
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 11,
+          "window": [
+            9,
+            12
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "strand_persistence",
+      "value": 40.0,
+      "is_default": false,
+      "slot": 4,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.6153846153846154,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            9,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            9
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 9,
+          "window": [
+            6,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 7,
+          "window": [
+            5,
+            10
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            12
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "nucleotide_rise",
+      "value": 5.9,
+      "is_default": false,
+      "slot": 5,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.6153846153846154,
+      "modes_seen": [
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 7,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            12
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 8,
+          "window": [
+            5,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 11,
+          "window": [
+            9,
+            12
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "nucleotide_rise",
+      "value": 6.6,
+      "is_default": false,
+      "slot": 6,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.6153846153846154,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            4,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            9
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 9,
+          "window": [
+            6,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 8,
+          "window": [
+            5,
+            10
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "nucleotide_rise",
+      "value": 7.0,
+      "is_default": false,
+      "slot": 7,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.6923076923076923,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            4,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 10,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            3,
+            9
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 9,
+          "window": [
+            5,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 8,
+          "window": [
+            4,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 6,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "coordinate_tolerance",
+      "value": 48.0,
+      "is_default": false,
+      "slot": 8,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.5384615384615384,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            6,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 7,
+          "window": [
+            5,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "coordinate_tolerance",
+      "value": 96.0,
+      "is_default": false,
+      "slot": 9,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.5384615384615384,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            6,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 7,
+          "window": [
+            5,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "surface_distance",
+      "value": 8.0,
+      "is_default": false,
+      "slot": 10,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.6153846153846154,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            8
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 9,
+          "window": [
+            6,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 8,
+          "window": [
+            5,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "surface_distance",
+      "value": 14.0,
+      "is_default": false,
+      "slot": 11,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.5384615384615384,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            9
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            7,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 9,
+          "window": [
+            5,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "surface_distance",
+      "value": 20.0,
+      "is_default": false,
+      "slot": 12,
+      "n_scored": 13,
+      "n_unscored": 2,
+      "hit_rate": 0.5384615384615384,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 5,
+          "window": [
+            4,
+            6
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            6
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            6,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 9,
+          "window": [
+            4,
+            11
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            8,
+            11
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": null,
+          "reason": "no window"
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "anchor_jitter",
+      "value": 1.0,
+      "is_default": false,
+      "slot": 13,
+      "n_scored": 15,
+      "n_unscored": 0,
+      "hit_rate": 0.4666666666666667,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            6,
+            12
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 7,
+          "window": [
+            5,
+            10
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            9,
+            12
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": 4,
+          "window": [
+            4,
+            4
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": 4,
+          "window": [
+            4,
+            4
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "anchor_jitter",
+      "value": 2.0,
+      "is_default": false,
+      "slot": 14,
+      "n_scored": 15,
+      "n_unscored": 0,
+      "hit_rate": 0.4666666666666667,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 11,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            6,
+            12
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 7,
+          "window": [
+            5,
+            10
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            9,
+            12
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": 4,
+          "window": [
+            4,
+            4
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": 4,
+          "window": [
+            4,
+            4
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "dial": "anchor_jitter",
+      "value": 3.0,
+      "is_default": false,
+      "slot": 15,
+      "n_scored": 15,
+      "n_unscored": 0,
+      "hit_rate": 0.4666666666666667,
+      "modes_seen": [
+        4,
+        5,
+        6,
+        7,
+        10,
+        12,
+        19
+      ],
+      "entries": [
+        {
+          "entry_id": "hnhx-ABEmax7.10",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "hnhx-ABEmax7.10-inserted",
+          "mode": 19,
+          "window": [
+            5,
+            20
+          ]
+        },
+        {
+          "entry_id": "komor-linker-16",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-BE3",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "bepigs-pi-16",
+          "mode": 12,
+          "window": [
+            8,
+            13
+          ]
+        },
+        {
+          "entry_id": "huangcp-ABEmax",
+          "mode": 6,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1012-ABEmax",
+          "mode": 5,
+          "window": [
+            4,
+            8
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1028-ABEmax",
+          "mode": 10,
+          "window": [
+            6,
+            12
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1041-ABEmax",
+          "mode": 7,
+          "window": [
+            5,
+            10
+          ]
+        },
+        {
+          "entry_id": "huangcp-CP1249-ABEmax",
+          "mode": 10,
+          "window": [
+            9,
+            12
+          ]
+        },
+        {
+          "entry_id": "tan2019-papap-5",
+          "mode": 5,
+          "window": [
+            4,
+            7
+          ]
+        },
+        {
+          "entry_id": "tan2019-papapap-7",
+          "mode": 5,
+          "window": [
+            3,
+            7
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-A3A-Y130F",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        },
+        {
+          "entry_id": "communbiol-dCas12a-ABE8e",
+          "mode": 4,
+          "window": [
+            3,
+            5
+          ]
+        }
+      ]
+    }
+  ],
+  "movement": [
+    {
+      "dial": "strand_persistence",
+      "median_shift": 0.0,
+      "max_shift": 3,
+      "fraction_unmoved": 0.7692307692307693,
+      "comparisons": 52
+    },
+    {
+      "dial": "nucleotide_rise",
+      "median_shift": 0.0,
+      "max_shift": 1,
+      "fraction_unmoved": 0.6923076923076923,
+      "comparisons": 39
+    },
+    {
+      "dial": "coordinate_tolerance",
+      "median_shift": 0.0,
+      "max_shift": 0,
+      "fraction_unmoved": 1.0,
+      "comparisons": 26
+    },
+    {
+      "dial": "surface_distance",
+      "median_shift": 0.0,
+      "max_shift": 2,
+      "fraction_unmoved": 0.8974358974358975,
+      "comparisons": 39
+    },
+    {
+      "dial": "anchor_jitter",
+      "median_shift": 0.0,
+      "max_shift": 1,
+      "fraction_unmoved": 0.7435897435897436,
+      "comparisons": 39
+    }
+  ]
+}

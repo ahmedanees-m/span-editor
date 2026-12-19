@@ -18,7 +18,7 @@ another paper's result.
 | `role` | `architecture`, `profile`, `external` | Architecture sources vary the tether and are the scarce resource. Profile sources supply per-position windows but vary deaminase or PAM variant. External sources are TALE-system work used as a check |
 | `tether_variation` | free text, `none` | What the study varies |
 | `readout_class` | `amplicon_sequencing`, `functional_selection`, `plant_system`, `in_vitro_deamination`, `sanger_deconvolution` | Determines whether entries from this source may be fitted. Only amplicon sequencing may. A gel-based deamination assay on purified protein and a Sanger trace deconvolved by EditR are quantitative enough to give a window and not enough to fit against |
-| `status` | `confirmed`, `verify_primary`, `to_retrieve`, `not_open_access`, `linker_lengths_unavailable`, `insertion_residues_unavailable`, `effector_geometry_missing`, `no_tether_variation` | Whether the entry has been checked against the primary, and where it has, what stopped it being curated. The three unavailable states all mean the same thing in practice: the geometry the model needs is in a figure panel rather than in the text or a table |
+| `status` | `confirmed`, `not_open_access`, `linker_lengths_unavailable`, `insertion_residues_unavailable`, `effector_geometry_missing`, `no_structure`, `no_tether_variation`, `outside_the_model` | Whether the entry has been checked against the primary, and where it has, what stopped it being curated. The three unavailable states all mean the same thing in practice: the geometry the model needs is in a figure panel rather than in the text or a table. `no_structure` means no R-loop structure is assigned for that ortholog, and `outside_the_model` means the study varies something a tether model does not represent. `analysis/source_reconciliation.py` derives the study counts quoted in the manuscript from this column, so a value added here must be added above as well |
 | `notes` | free text | Restrictions that apply to entries drawn from this source |
 
 ## architectures.tsv
@@ -154,12 +154,11 @@ constant that minimises the squared error uses every position instead. The
 constant is obtained in closed form per entry and never carried between entries,
 so it adds nothing to the fitted parameter count.
 
-`configs/assigned_inputs.yaml` holds the inputs that are assigned rather than
-fitted: persistence lengths, coarse radii, effector geometry, per-structure chain
-assignments and the choice of structure per ortholog. Every entry carries a
-status. `measured` means it was taken from the cited structure, `to_verify` that
-the primary citation is still to be attached, and `provisional` that the value is
-dimensionally reasonable but has been neither read nor measured.
+`configs/assigned_inputs.yaml` holds the inputs that are assigned, not fitted:
+persistence lengths, coarse radii, effector geometry, per-structure chain
+assignments and the choice of structure per ortholog. Each entry carries its
+value, the span of reported values where one is cited, and the source it is read
+from.
 
 ## Example rows
 

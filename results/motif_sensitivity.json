@@ -1,0 +1,337 @@
+{
+  "motif_classes": {
+    "apobec": {
+      "base_weights": {
+        "T": 1.0,
+        "C": 0.6,
+        "A": 0.4,
+        "G": 0.2
+      },
+      "reference": "reported characterisation of APOBEC family preference"
+    },
+    "flat": {
+      "base_weights": {},
+      "reference": "no reported preference applied"
+    }
+  },
+  "effector_assignment": {
+    "abemax": "flat",
+    "apobec1": "apobec",
+    "apobec1_inserted": "apobec",
+    "ha3a": "apobec",
+    "tada8e": "flat",
+    "tada_inserted": "flat"
+  },
+  "entries_with_sequence": [],
+  "entries_in_weighted_classes": [
+    "komor-linker-3",
+    "komor-linker-16",
+    "komor-linker-21",
+    "bepigs-BE3",
+    "bepigs-pi-16",
+    "bepigs-pi-8",
+    "bepigs-pi-3",
+    "bepigs-ruvc-16",
+    "tan2019-xten-16",
+    "tan2019-pap-3",
+    "tan2019-papap-5",
+    "tan2019-papapap-7",
+    "communbiol-dCas12a-A3A",
+    "communbiol-dCas12a-A3A-Y130F"
+  ],
+  "sequences_sampled": 512,
+  "seed": 20260101,
+  "entries": [
+    {
+      "entry_id": "komor-linker-3",
+      "effector": "apobec1",
+      "motif_class": "apobec",
+      "flat_mode": 5,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "fraction_moved": 0.498046875,
+      "max_sampled_shift": 2,
+      "adversarially_reachable": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "max_adversarial_shift": 2
+    },
+    {
+      "entry_id": "komor-linker-16",
+      "effector": "apobec1",
+      "motif_class": "apobec",
+      "flat_mode": 5,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fraction_moved": 0.576171875,
+      "max_sampled_shift": 3,
+      "adversarially_reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_adversarial_shift": 3
+    },
+    {
+      "entry_id": "komor-linker-21",
+      "effector": "apobec1",
+      "motif_class": "apobec",
+      "flat_mode": 5,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fraction_moved": 0.564453125,
+      "max_sampled_shift": 3,
+      "adversarially_reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_adversarial_shift": 3
+    },
+    {
+      "entry_id": "bepigs-BE3",
+      "effector": "apobec1",
+      "motif_class": "apobec",
+      "flat_mode": 5,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fraction_moved": 0.609375,
+      "max_sampled_shift": 3,
+      "adversarially_reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_adversarial_shift": 3
+    },
+    {
+      "entry_id": "bepigs-pi-16",
+      "effector": "apobec1_inserted",
+      "motif_class": "apobec",
+      "flat_mode": 11,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "fraction_moved": 0.560546875,
+      "max_sampled_shift": 2,
+      "adversarially_reachable": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "max_adversarial_shift": 2
+    },
+    {
+      "entry_id": "bepigs-pi-8",
+      "effector": "apobec1_inserted",
+      "motif_class": "apobec",
+      "flat_mode": 10,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        9,
+        10,
+        11
+      ],
+      "fraction_moved": 0.265625,
+      "max_sampled_shift": 1,
+      "adversarially_reachable": [
+        9,
+        10,
+        11
+      ],
+      "max_adversarial_shift": 1
+    },
+    {
+      "entry_id": "bepigs-ruvc-16",
+      "effector": "apobec1_inserted",
+      "motif_class": "apobec",
+      "flat_mode": 11,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "fraction_moved": 0.59375,
+      "max_sampled_shift": 3,
+      "adversarially_reachable": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "max_adversarial_shift": 4
+    },
+    {
+      "entry_id": "tan2019-xten-16",
+      "effector": "apobec1",
+      "motif_class": "apobec",
+      "flat_mode": 5,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fraction_moved": 0.57421875,
+      "max_sampled_shift": 3,
+      "adversarially_reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_adversarial_shift": 3
+    },
+    {
+      "entry_id": "tan2019-pap-3",
+      "effector": "apobec1",
+      "motif_class": "apobec",
+      "flat_mode": 6,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "fraction_moved": 0.455078125,
+      "max_sampled_shift": 2,
+      "adversarially_reachable": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "max_adversarial_shift": 2
+    },
+    {
+      "entry_id": "tan2019-papap-5",
+      "effector": "apobec1",
+      "motif_class": "apobec",
+      "flat_mode": 6,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fraction_moved": 0.591796875,
+      "max_sampled_shift": 3,
+      "adversarially_reachable": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "max_adversarial_shift": 3
+    },
+    {
+      "entry_id": "tan2019-papapap-7",
+      "effector": "apobec1",
+      "motif_class": "apobec",
+      "flat_mode": 5,
+      "weight_ratio": 0.2,
+      "sampled_sequences": 512,
+      "sampled_modes": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "fraction_moved": 0.59765625,
+      "max_sampled_shift": 2,
+      "adversarially_reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "max_adversarial_shift": 3
+    }
+  ],
+  "skipped": [
+    {
+      "entry_id": "bepigs-pi-3",
+      "reason": "every conformation of xten-3 clashes with the editor, over 400000 chains"
+    },
+    {
+      "entry_id": "communbiol-dCas12a-A3A",
+      "reason": "no window"
+    },
+    {
+      "entry_id": "communbiol-dCas12a-A3A-Y130F",
+      "reason": "no window"
+    }
+  ],
+  "max_sampled_shift": 3,
+  "max_adversarial_shift": 4
+}

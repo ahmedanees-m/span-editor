@@ -140,7 +140,7 @@ def main(argv: list[str] | None = None) -> int:
               f"within one nucleotide at {len(hits)} of {len(modes)} radii")
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as handle:
+    with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(
             {"fitted_capture_radius": fitted.capture_radius, "radii": args.radii,
              "held": {"ssdna_persistence": fitted.ssdna_persistence,

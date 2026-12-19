@@ -129,7 +129,7 @@ def main(argv: list[str] | None = None) -> int:
           f"{[round(row['centre_of_mass'], 2) for row in rows]}")
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as handle:
+    with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(report, handle, indent=2)
         handle.write("\n")
     return 0

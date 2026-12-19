@@ -149,7 +149,7 @@ def main(argv: list[str] | None = None) -> int:
               f"interval excludes zero at {sum(1 for e in excl if e)} of {len(excl)} seeds")
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as handle:
+    with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
         json.dump({"seeds": args.seeds, "summary": summary,
                    "entries": {str(k): v for k, v in by_seed.items()}},
                   handle, indent=2)

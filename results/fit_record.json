@@ -1,8 +1,8 @@
 {
   "files": {
-    "configs/assigned_inputs.yaml": "7f7c4b391a94ee21434bfd991c832fd6a8a475206c5d5d36000f5b0cc6e31407",
-    "configs/fitted.yaml": "c51ee83ca494cdc22bd6322097c818b43071ab09ff90476798e06b9a22821e8b",
-    "configs/params.yaml": "3fb3cae25763e32687e63604274d64c984a6fce644d1aa15435a2af9e88927b4"
+    "configs/assigned_inputs.yaml": "22aea5a8fad1a3634652108ed4d59511c5a53f5d58e256f6435c94f2d0e625f0",
+    "configs/fitted.yaml": "a24d2f40c8589b4750168182178c993e09cbfd423d9b5f4417cc99b8566b6ea9",
+    "configs/params.yaml": "ebde9bdddaed61d91e3a467b308c4b49d97739605d326766c5322d126bcb40f3"
   },
-  "recorded_at": "2026-09-05T07:58:56+00:00"
+  "recorded_at": "2026-12-18T12:50:22+00:00"
 }

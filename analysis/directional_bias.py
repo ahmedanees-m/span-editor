@@ -224,7 +224,7 @@ def main(argv: list[str] | None = None) -> int:
                       f"{sum(1 for e in excl if e)} of {len(excl)} seeds")
         out = args.out.with_name("distance_seed_stability.json")
         out.parent.mkdir(parents=True, exist_ok=True)
-        with open(out, "w", encoding="utf-8") as handle:
+        with open(out, "w", encoding="utf-8", newline="\n") as handle:
             json.dump({"seeds": list(stability["entries"]), "summary": per_seed},
                       handle, indent=2)
             handle.write("\n")
@@ -335,7 +335,7 @@ def main(argv: list[str] | None = None) -> int:
         )
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as handle:
+    with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
         json.dump({"entries": rows, "summary": summary}, handle, indent=2)
         handle.write("\n")
     return 0

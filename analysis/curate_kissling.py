@@ -151,7 +151,7 @@ def main(argv: list[str] | None = None) -> int:
         writer.writerows(existing + rows)
 
     args.summary.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.summary, "w", encoding="utf-8") as handle:
+    with open(args.summary, "w", encoding="utf-8", newline="\n") as handle:
         json.dump({"workbook": str(args.workbook), "entries": summary}, handle, indent=2)
         handle.write("\n")
 

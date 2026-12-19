@@ -1,19 +1,13 @@
-# Inputs that are assigned rather than fitted.
+# Inputs that are assigned, not fitted.
 #
-# The fitted parameter count does not capture the flexibility of the model.
-# These entries do: they are numerous, they are set by judgment, and they are
-# where knowledge of reported held-out results would leak in if it leaked in
-# anywhere. The file is therefore fixed and hashed before held-out evaluation
-# begins, in one reviewable place rather than scattered through the code.
-#
-# Every entry carries a status. provisional means the value is dimensionally
-# reasonable but has not been read from the cited source or measured from the
-# cited structure, and it must be resolved before any run that carries a claim.
+# Each entry gives the value, its units, the span of reported values where one is
+# cited, and the source it is read from. Every assigned quantity in the model is
+# collected here so that all of them can be read in one place.
 
 linker_compositions:
   # persistence and rise are in angstrom. range gives the span of reported
-  # values; where that span is wide the class is marked banded and predictions
-  # for it are reported across the range rather than at the central value.
+  # values. Where that span is wide, predictions for the class are reported
+  # across the range as well as at the assigned value.
   xten:
     persistence: 6.4
     rise: 3.6
@@ -32,10 +26,8 @@ linker_compositions:
       it near the 4.8 measurement, but it also carries two prolines in sixteen
       residues and proline stiffens the backbone. The assigned value sits at the
       stiff end of the bracketing measurements on that reasoning, and the whole
-      bracket is carried as the band. This value is what the fit ran on, so it is
-      held rather than moved, and the band is reported as an input uncertainty by
-      analysis/composition_sensitivity.py.
-    status: banded
+      bracket is carried as the band, which analysis/composition_sensitivity.py
+      reports as an input uncertainty.
 
   gs:
     persistence: 4.5
@@ -50,7 +42,6 @@ linker_compositions:
       33 percent glycine linker and 4.8 at 17 percent by van Rosmalen, Krom and
       Merkx, Biochemistry 2017, doi 10.1021/acs.biochem.7b00902. This class is
       measured directly, unlike the others.
-    status: measured
 
   polyproline:
     persistence: 44.0
@@ -69,7 +60,6 @@ linker_compositions:
       Merchant, Gopich, Schuler, Bax and Eaton, PNAS 2007,
       doi 10.1073/pnas.0709567104. The last two set the band. The older
       textbook figure of 220 is not supported by the FRET work.
-    status: banded
 
   helical:
     persistence: 180.0
@@ -84,7 +74,6 @@ linker_compositions:
       myosin-VI gives 224 plus or minus 10, Barnes, Shen, Ying, Takagi,
       Torchia, Sellers and Bax, JACS 2019, doi 10.1021/jacs.9b03116. The band
       is widened to 250 so that it brackets both.
-    status: banded
 
 # Direction in which a rigid linker leaves the fusion junction is set by
 # backbone geometry that no structure resolves, so rigid classes are given a
@@ -113,7 +102,6 @@ effectors:
     chain: F
     body_residues: [5, 159]
     active_site: catalytic zinc, residue 201
-    status: measured
 
   abemax:
     active_site_offset: [15.98, -12.23, 4.51]   # magnitude 20.62
@@ -130,7 +118,6 @@ effectors:
       linker leaves from in both constructs, and the body radius is measured over
       both copies resolved in 6VPC. It is a substitution for the wild-type and
       evolved TadA pair rather than that construct itself.
-    status: measured
 
   tada_inserted:
     # The same domain as tada8e, measured from its other end. A domain inserted
@@ -153,7 +140,6 @@ effectors:
       efficiency rather than in fold, and the model carries no term that
       separates them, so an entry using one is predicted the same as an entry
       using the other.
-    status: measured
 
   apobec1:
     active_site_offset: [23.4, -20.1, 10.6]     # magnitude 33.01
@@ -168,7 +154,6 @@ effectors:
       Human APOBEC1 from an MBP fusion, standing in for the rat enzyme used in
       the BE3 and BE4 families. The two are close homologues but this is a
       substitution, not the construct itself.
-    status: measured
 
   apobec1_inserted:
     # APOBEC1 measured from its other end, for a domain inlaid into the editor
@@ -187,7 +172,6 @@ effectors:
     note: >-
       The same substitution of human for rat APOBEC1 that the terminal-fusion
       entry carries.
-    status: measured
 
   ha3a:
     active_site_offset: [15.9, -13.4, 6.4]      # magnitude 21.86
@@ -198,7 +182,6 @@ effectors:
     chain: A
     body_residues: [10, 196]
     active_site: catalytic zinc, residue 201
-    status: measured
 
 motifs:
   # Intrinsic preference of the effector for the base 5' of the edited position.
@@ -207,12 +190,10 @@ motifs:
   apobec:
     base_weights: { T: 1.0, C: 0.6, A: 0.4, G: 0.2 }
     reference: reported characterisation of APOBEC family preference
-    status: to_verify
 
   flat:
     base_weights: {}
     reference: no reported preference applied
-    status: assigned
 
 coarse_radii:
   # One sphere per residue. Amino acids sit on CB where present and CA

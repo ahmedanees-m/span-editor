@@ -1,0 +1,362 @@
+{
+  "publications_screened": 29,
+  "register_rows": 28,
+  "rows_by_role": {
+    "architecture": 16,
+    "external": 5,
+    "profile": 7
+  },
+  "architecture_rows": 16,
+  "architecture_included": [
+    "bepigs2019",
+    "communbiol2022",
+    "hnhx2021",
+    "huangcp",
+    "komor2016",
+    "tan2019"
+  ],
+  "architecture_excluded": {
+    "koblan2018": "no_tether_variation",
+    "tan2020": "effector_geometry_missing",
+    "nme2inlay2023": "insertion_residues_unavailable",
+    "li2018": "not_open_access",
+    "plantcomm2023": "linker_lengths_unavailable",
+    "abenw1_2026": "outside_the_model",
+    "shi2026": "not_open_access",
+    "kuang2021": "not_open_access",
+    "zhao2022": "outside_the_model",
+    "iscb_family": "no_structure"
+  },
+  "exclusion_reasons": {
+    "effector_geometry_missing": 1,
+    "insertion_residues_unavailable": 1,
+    "linker_lengths_unavailable": 1,
+    "no_structure": 1,
+    "no_tether_variation": 1,
+    "not_open_access": 3,
+    "outside_the_model": 2
+  },
+  "contributing_studies": {
+    "bepigs2019": 5,
+    "communbiol2022": 3,
+    "hnhx2021": 4,
+    "huangcp": 5,
+    "kissling2025": 26,
+    "komor2016": 3,
+    "tan2019": 4
+  },
+  "corpus_entries": 50,
+  "contributors_with_profile_role": [
+    "kissling2025"
+  ],
+  "table": [
+    {
+      "key": "abenw1_2026",
+      "citation": "ABE-NW1 and ABE-NW1-NL, Nat Commun 2026",
+      "doi": "",
+      "role": "architecture",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "outside_the_model",
+      "entries_contributed": 0,
+      "notes": "TadA-NW1 carries a naturally occurring oligonucleotide binding module in its own deaminase active centre, so the window narrows from the ten nucleotides of TadA-8e-derived ABEs to four through the deaminase binding the substrate rather than through the tether. Outside what a tether model represents"
+    },
+    {
+      "key": "bepigs2019",
+      "citation": "Wang Y, Zhou L, Liu N, Yao S. BE-PIGS: a base-editing tool with deaminases inlaid into Cas9 PI domain significantly expanded the editing scope. Signal Transduct Target Ther 2019;4:36",
+      "doi": "10.1038/s41392-019-0072-7",
+      "role": "architecture",
+      "tether_variation": "inlay_and_linker_length",
+      "readout_class": "sanger_deconvolution",
+      "status": "confirmed",
+      "entries_contributed": 5,
+      "notes": "APOBEC1 inlaid between G1054 and E1055 and between G1246 and S1247, with an amino-terminal linker of 16, 8 or 3 residues and a return linker of 32. The PAM-interacting inlay edits positions 4 to 14"
+    },
+    {
+      "key": "communbiol2022",
+      "citation": "Chen F, Lian M, Ma B, Gou S, Luo X, Yang K, Shi H, Xie J, Ge W, Ouyang Z, Lai C, Li N, Zhang Q, Jin Q, Liang Y, Chen T, Wang J, Zhao X, Li L, Yu M, Ye Y, Wang K, Wu H, Lai L. Multiplexed base editing through Cas12a variant-mediated cytosine and adenine base editors. Commun Biol 2022;5:1163",
+      "doi": "10.1038/s42003-022-04152-8",
+      "role": "architecture",
+      "tether_variation": "cas12a_scaffold_and_deaminase",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 3,
+      "notes": "Windows in Cas12a numbering: hA3A 6 to 15, hA3A-Y130F 6 to 12, TadA8e 8 to 12. The paper states neither the linker nor the terminus. Both were taken from the deposited sequence of the authors' plasmid, Addgene 193640: human APOBEC3A at 409 to 1005 with phenylalanine at residue 130, then SGSETPGTSESATPES, then LbCas12a. An amino-terminal deaminase on a 16-residue XTEN"
+    },
+    {
+      "key": "hnhx2021",
+      "citation": "Villiger L, Schmidheini L, Mathis N, Rothgangl T, Marquart K, Schwank G. Replacing the SpCas9 HNH domain by deaminases generates compact base editors with an alternative targeting scope. Mol Ther Nucleic Acids 2021;26:502-510",
+      "doi": "10.1016/j.omtn.2021.08.025",
+      "role": "architecture",
+      "tether_variation": "anchor_transfer_and_hnh_removal",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 4,
+      "notes": "HNH taken as residues 775 to 908. The insertion joins S793 to the TadA amino terminus through GGS and the TadA carboxy terminus to R919 through SGG. Windows are quoted in the text and per-position values appear only in figures"
+    },
+    {
+      "key": "huangcp",
+      "citation": "Huang TP, Zhao KT, Miller SM, Gaudelli NM, Oakes BL, Fellmann C, Savage DF, Liu DR. Circularly permuted and PAM-modified Cas9 variants broaden the targeting scope of base editors. Nat Biotechnol 2019;37:626-631",
+      "doi": "10.1038/s41587-019-0134-y",
+      "role": "architecture",
+      "tether_variation": "anchor_reorganisation",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 5,
+      "notes": "Five permutants, CP1012, CP1028, CP1041, CP1249 and CP1300, the number naming the new amino terminus. ABEmax edits positions 4 to 7 and the permutants 4 to 12, with CP1041 the broadest"
+    },
+    {
+      "key": "iscb_family",
+      "citation": "miBE, IminiBE and SIminiBE, enIscB",
+      "doi": "",
+      "role": "architecture",
+      "tether_variation": "compact_scaffold",
+      "readout_class": "amplicon_sequencing",
+      "status": "no_structure",
+      "entries_contributed": 0,
+      "notes": "Two studies held as one register row: miBE and enIscB from the first, IminiBE and SIminiBE from the second. Minimal tether variation, and no R-loop structure is assigned for IscB, so nothing can be placed in a frame"
+    },
+    {
+      "key": "koblan2018",
+      "citation": "Koblan LW, Doman JL, Wilson C, Levy JM, Tay T, Newby GA, Maianti JP, Raguram A, Liu DR. Improving cytidine and adenine base editors by expression optimization and ancestral reconstruction. Nat Biotechnol 2018;36:843-846",
+      "doi": "10.1038/nbt.4172",
+      "role": "architecture",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "no_tether_variation",
+      "entries_contributed": 0,
+      "notes": "The improvements are nuclear localisation and codon usage; the linkers are unchanged and the editing window is reported unchanged. A specificity control rather than an architecture source"
+    },
+    {
+      "key": "komor2016",
+      "citation": "Komor AC, Kim YB, Packer MS, Zuris JA, Liu DR. Programmable editing of a target base in genomic DNA without double-stranded DNA cleavage. Nature 2016;533:420-424",
+      "doi": "10.1038/nature17946",
+      "role": "architecture",
+      "tether_variation": "linker_length",
+      "readout_class": "in_vitro_deamination",
+      "status": "confirmed",
+      "entries_contributed": 3,
+      "notes": "Purified rAPOBEC1-dCas9 on double-stranded DNA with linkers stated as GGS, (GGS)3, a 16-residue XTEN and (GGS)7, being 3, 9, 16 and 21 residues. Window width read from the gel panels and quoted in the text. The only source that states linker length in residues, and the width claims rest on it"
+    },
+    {
+      "key": "kuang2021",
+      "citation": "Kuang et al., 2021",
+      "doi": "",
+      "role": "architecture",
+      "tether_variation": "linker_length",
+      "readout_class": "amplicon_sequencing",
+      "status": "not_open_access",
+      "entries_contributed": 0,
+      "notes": "Cited as prior linker work by Shi and colleagues. A review that surveys linker length among other optimisations rather than reporting an architecture series of its own, and the full text is not open access"
+    },
+    {
+      "key": "li2018",
+      "citation": "Li X, Wang Y, Liu Y, Yang B, Wang X, Wei J, Lu Z, Zhang Y, Wu J, Huang X, Yang L, Chen J. Base editing with a Cpf1-cytidine deaminase fusion. Nat Biotechnol 2018;36:324-327",
+      "doi": "10.1038/nbt.4102",
+      "role": "architecture",
+      "tether_variation": "cas12a_architecture",
+      "readout_class": "amplicon_sequencing",
+      "status": "not_open_access",
+      "entries_contributed": 0,
+      "notes": "Not in the open-access set. Its construct map, Addgene 107685, is the arrangement the later Cas12a base editors inherit, and the same arrangement appears in the plasmid Chen and colleagues deposited"
+    },
+    {
+      "key": "nme2inlay2023",
+      "citation": "Bamidele N, Zhang H, Dong X, Cheng H, Gaston N, Feinzig H, Cao H, Kelly K, Watts JK, Xie J, Gao G, Sontheimer EJ. Domain-inlaid Nme2Cas9 adenine base editors with improved activity and targeting scope. Nat Commun 2024;15:1697",
+      "doi": "10.1038/s41467-024-45763-5",
+      "role": "architecture",
+      "tether_variation": "domain_insertion",
+      "readout_class": "amplicon_sequencing",
+      "status": "insertion_residues_unavailable",
+      "entries_contributed": 0,
+      "notes": "Eight insertion sites with TadA8e between two 20-residue linkers; i1 edits PAM-distally and i7 and i8 PAM-proximally. The residue numbers appear only in a figure panel, and the structure used is Nme1Cas9 rather than Nme2Cas9, so no entry can be built"
+    },
+    {
+      "key": "plantcomm2023",
+      "citation": "Cheng Y, Zhang Y, Li G, Fang H, Sretenovic S, Fan A, Li J, Xu J, Que Q, Qi Y. CRISPR-Cas12a base editors confer efficient multiplexed genome editing in rice. Plant Commun 2023;4:100601",
+      "doi": "10.1016/j.xplc.2023.100601",
+      "role": "architecture",
+      "tether_variation": "linker_length",
+      "readout_class": "plant_system",
+      "status": "linker_lengths_unavailable",
+      "entries_contributed": 0,
+      "notes": "dLbCas12a-D156R ABE edits A8 to A11 and the CBE prefers C10, but the seven connector sequences appear only in a figure panel, so no entry can record a contour length"
+    },
+    {
+      "key": "shi2026",
+      "citation": "Shi Y, Yuan Y, Qin L, Zhou F, Wu G, Li B, Yao P, Shi M, Ma L, Wang Y, Zhang Y, Wang C, Wang X, Huang B, Chen J, Xiang Z, Lin Q, Huang J. Optimizing linker length of base editors for precise crop breeding and gene therapy. J Genet Genomics 2026;53:1125-1137",
+      "doi": "10.1016/j.jgg.2026.02.021",
+      "role": "architecture",
+      "tether_variation": "linker_length",
+      "readout_class": "amplicon_sequencing",
+      "status": "not_open_access",
+      "entries_contributed": 0,
+      "notes": "Not in the open-access set at PubMed Central"
+    },
+    {
+      "key": "tan2019",
+      "citation": "Tan J, Zhang F, Karcher D, Bock R. Engineering of high-precision base editors for site-specific single nucleotide replacement. Nat Commun 2019;10:439",
+      "doi": "10.1038/s41467-018-08034-8",
+      "role": "architecture",
+      "tether_variation": "rigidity_and_terminus",
+      "readout_class": "functional_selection",
+      "status": "confirmed",
+      "entries_contributed": 4,
+      "notes": "Ten rigid proline-containing linkers against the 16-residue XTEN. Three residues and no linker abolish editing, five to seven narrow the window to positions 14 to 16 from the PAM, and longer ones widen it again. Positions are quoted relative to the PAM and converted on the reading that the last protospacer base is -1"
+    },
+    {
+      "key": "tan2020",
+      "citation": "Tan J, Zhang F, Karcher D, Bock R. Expanding the genome-targeting scope and the site selectivity of high-precision base editors. Nat Commun 2020;11:629",
+      "doi": "10.1038/s41467-020-14465-z",
+      "role": "architecture",
+      "tether_variation": "deaminase_truncation",
+      "readout_class": "functional_selection",
+      "status": "effector_geometry_missing",
+      "entries_contributed": 0,
+      "notes": "Varies the carboxy-terminal tail of CDA1 by 13 to 20 residues, which is tether length expressed through the effector rather than through the linker. No structure is assigned for CDA1, so no offsets or body radius can be measured and no entry can be built"
+    },
+    {
+      "key": "zhao2022",
+      "citation": "Zhao et al., 2022",
+      "doi": "",
+      "role": "architecture",
+      "tether_variation": "linker_length",
+      "readout_class": "amplicon_sequencing",
+      "status": "outside_the_model",
+      "entries_contributed": 0,
+      "notes": "Cited as prior linker work by Shi and colleagues. The tether variation is a deletion: ABE8.17 uses a 32-residue (SGGS)2-XTEN-(SGGS)2 linker and ABE8.17-NL removes it entirely, narrowing the reported window to 2 to 4 nucleotides. A zero-residue linker gives the model no chain to grow, so the pair cannot be scored as a length contrast, and the 32-residue parent repeats an amino-terminal XTEN-32 architecture already in the corpus"
+    },
+    {
+      "key": "evers2006",
+      "citation": "Evers TH, van Dongen EMWM, Faesen AC, Meijer EW, Merkx M. Quantitative understanding of the energy transfer between fluorescent proteins connected via flexible peptide linkers. Biochemistry 2006;45:13183-13192",
+      "doi": "10.1021/bi061288t",
+      "role": "external",
+      "tether_variation": "none",
+      "readout_class": "fret",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Worm-like-chain fit to FRET between fluorescent domains joined by GlyGlySer repeats gives a persistence length of 4.5 angstrom. The primary source for the gs composition class"
+    },
+    {
+      "key": "feola2024",
+      "citation": "Feola M, Pulicani S, Tkach D, Boyne A, Hong R, Mayer L, Duclert A, Duchateau P, Juillerat A. Comprehensive analysis of the editing window of C-to-T TALE base editors. Sci Rep 2024;14:12870",
+      "doi": "10.1038/s41598-024-63203-8",
+      "role": "external",
+      "tether_variation": "tale_linker",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Three connector scaffolds between the TALE array and the split deaminase: C40 at about 43 residues, C11 at 20 and C0 at 3. Both halves carry a scaffold, so the connector is varied on both sides and the check stays qualitative. C0 does not edit at any spacer length"
+    },
+    {
+      "key": "mi2025",
+      "citation": "Mi L, Li YX, Lv X, Wan ZL, Liu X, Zhang K, Li H, Yao Y, Zhang L, Xu Z, Zhuang X, Ji K, Jiang M, Wang Y, Lu P. Computational design of a high-precision mitochondrial DNA cytosine base editor. Nat Struct Mol Biol 2025;32:2575-2586",
+      "doi": "10.1038/s41594-025-01714-2",
+      "role": "external",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Designed rigid TALE-deaminase interface, named TALE-oriented deaminase"
+    },
+    {
+      "key": "vanrosmalen2017",
+      "citation": "van Rosmalen M, Krom M, Merkx M. Tuning the flexibility of glycine-serine linkers to allow rational design of multidomain proteins. Biochemistry 2017;56:6565-6574",
+      "doi": "10.1021/acs.biochem.7b00902",
+      "role": "external",
+      "tether_variation": "none",
+      "readout_class": "fret",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Worm-like-chain fits across a glycine series give 4.5 angstrom at 33 percent glycine, 4.8 at 17 percent and 6.2 with none, reproducing Evers at 4.5. These bracket the xten class, for which no direct measurement is available, so that class is banded over 4.5 to 6.4 rather than pinned"
+    },
+    {
+      "key": "xiang2025",
+      "citation": "Xiang J, Xu W, Wu J, Luo Y, Liu C, Hou Y, Chen J, Yang B. Structural insights into DdCBE in action enable high-precision mitochondrial DNA editing. Mol Cell 2025;85:3357-3372.e9",
+      "doi": "10.1016/j.molcel.2025.08.016",
+      "role": "external",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Cryo-electron microscopy of DdCBE, with the WinPred window predictor"
+    },
+    {
+      "key": "arbab2020",
+      "citation": "Arbab M, Shen MW, Mok B, Wilson C, Matuszek \u017b, Cassa CA, Liu DR. Determinants of Base Editing Outcomes from Target Library Analysis and Machine Learning. Cell 2020;182:463-480.e30",
+      "doi": "10.1016/j.cell.2020.05.037",
+      "role": "profile",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Eleven editors across more than 38,000 sites"
+    },
+    {
+      "key": "bedatahive2024",
+      "citation": "Schneider L, Minary P. Be-dataHIVE: a base editing database. BMC Bioinformatics 2024;25:330",
+      "doi": "10.1186/s12859-024-05898-0",
+      "role": "profile",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Aggregated schema"
+    },
+    {
+      "key": "kim2024",
+      "citation": "Kim N, Choi S, Kim S, Song M, Seo JH, Min S, Park J, Cho SR, Kim HH. Deep learning models to predict the editing efficiencies and outcomes of diverse base editors. Nat Biotechnol 2024;42:484-497",
+      "doi": "10.1038/s41587-023-01792-x",
+      "role": "profile",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Windows, outcomes and motifs for seven base editors and nine Cas9 variants in one assay"
+    },
+    {
+      "key": "kissling2025",
+      "citation": "Kissling L, Mollaysa A, Janjuha S, Mathis N, Marquart KF, Weber Y, Moon WJ, Lin PJC, Fan SHY, Muramatsu H, Vadovics M, Allam A, Pardi N, Tam YK, Krauthammer M, Schwank G. Predicting adenine base editing efficiencies in different cellular contexts by deep learning. Genome Biol 2025;26:115",
+      "doi": "10.1186/s13059-025-03586-7",
+      "role": "profile",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 26,
+      "notes": "Per-position efficiency for six architectures, in vitro and in vivo, curated from Additional file 4. The paper names ABEmax and ABE8e without stating a linker length, so the 32 residues those entries carry come from the construct architecture rather than from this source"
+    },
+    {
+      "key": "marquart2021",
+      "citation": "Marquart KF, Allam A, Janjuha S, Sintsova A, Villiger L, Frey N, Krauthammer M, Schwank G. Predicting base editing outcomes with an attention-based deep learning algorithm trained on high-throughput target library screens. Nat Commun 2021;12:5114",
+      "doi": "10.1038/s41467-021-25375-z",
+      "role": "profile",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Four architectures against one library of 28,000 targets"
+    },
+    {
+      "key": "pallaseni2022",
+      "citation": "Pallaseni A, Peets EM, Koeppel J, Weller J, Vanderstichele T, Ho UL, Crepaldi L, van\u00a0Leeuwen J, Allen F, Parts L. Predicting base editing outcomes using position-specific sequence determinants. Nucleic Acids Res 2022;50:3551-3564",
+      "doi": "10.1093/nar/gkac161",
+      "role": "profile",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Position-specific determinants in two cell lines"
+    },
+    {
+      "key": "zhou2024",
+      "citation": "Zhou X, Gao J, Luo L, Huang C, Wu J, Wang X. Comprehensive evaluation and prediction of editing outcomes for near-PAMless adenine and cytosine base editors. Commun Biol 2024;7:1389",
+      "doi": "10.1038/s42003-024-07078-5",
+      "role": "profile",
+      "tether_variation": "none",
+      "readout_class": "amplicon_sequencing",
+      "status": "confirmed",
+      "entries_contributed": 0,
+      "notes": "Near-PAMless ABE and CBE"
+    }
+  ]
+}
