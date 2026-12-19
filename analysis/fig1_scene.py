@@ -155,7 +155,7 @@ def main(argv=None) -> int:
         "junction": [round(float(v), 2) for v in junction_point],
         "linker_path": [[round(float(v), 2) for v in p] for p in np.asarray(path)],
     }
-    args.out.write_text(json.dumps(payload, indent=1), encoding="utf-8")
+    args.out.write_text(json.dumps(payload, indent=1), encoding="utf-8", newline="\n")
     print("wrote", args.out)
     print("  protein CA", len(payload["protein"]), "guide", len(payload["guide"]),
           "target", len(payload["target_strand"]), "displaced", len(payload["displaced_strand"]))

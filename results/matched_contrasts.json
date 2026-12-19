@@ -1,0 +1,447 @@
+{
+  "matched_on": [
+    "source_key",
+    "effector",
+    "readout_class",
+    "ortholog",
+    "scaffold_variant"
+  ],
+  "relaxed_match_on": [
+    "source_key",
+    "readout_class",
+    "ortholog"
+  ],
+  "covariates_reported": [
+    "editor",
+    "context",
+    "linker_composition",
+    "tier",
+    "split",
+    "effector"
+  ],
+  "n_usable_entries": 41,
+  "site_contrasts": [
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-ABEmax",
+      "second": "huangcp-CP1012-ABEmax",
+      "observed_shift": 2,
+      "predicted_shift": 1,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "n_terminal",
+      "to_site": "cp1012",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-ABEmax",
+      "second": "huangcp-CP1028-ABEmax",
+      "observed_shift": 2,
+      "predicted_shift": 5,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "n_terminal",
+      "to_site": "cp1028",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-ABEmax",
+      "second": "huangcp-CP1041-ABEmax",
+      "observed_shift": 2,
+      "predicted_shift": 2,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "n_terminal",
+      "to_site": "cp1041",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-ABEmax",
+      "second": "huangcp-CP1249-ABEmax",
+      "observed_shift": 2,
+      "predicted_shift": 5,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "n_terminal",
+      "to_site": "cp1249",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1012-ABEmax",
+      "second": "huangcp-CP1028-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 4,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1012",
+      "to_site": "cp1028",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1012-ABEmax",
+      "second": "huangcp-CP1041-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 1,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1012",
+      "to_site": "cp1041",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1012-ABEmax",
+      "second": "huangcp-CP1249-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 4,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1012",
+      "to_site": "cp1249",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1028-ABEmax",
+      "second": "huangcp-CP1041-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": -3,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1028",
+      "to_site": "cp1041",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1028-ABEmax",
+      "second": "huangcp-CP1249-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 0,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1028",
+      "to_site": "cp1249",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1041-ABEmax",
+      "second": "huangcp-CP1249-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 3,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1041",
+      "to_site": "cp1249",
+      "linker": "xten-32"
+    }
+  ],
+  "length_contrasts": [
+    {
+      "source_key": "tan2019",
+      "first": "tan2019-papap-5",
+      "second": "tan2019-papapap-7",
+      "observed_shift": 0,
+      "predicted_shift": -1,
+      "still_differing": [
+        "construct name"
+      ],
+      "site": "n_terminal",
+      "from_linker": "polyproline-5",
+      "to_linker": "polyproline-7",
+      "length_change": 2
+    }
+  ],
+  "relaxed_site_contrasts": [
+    {
+      "source_key": "bepigs2019",
+      "first": "bepigs-BE3",
+      "second": "bepigs-pi-16",
+      "observed_shift": 3,
+      "predicted_shift": 6,
+      "still_differing": [
+        "construct name",
+        "deaminase"
+      ],
+      "from_site": "n_terminal",
+      "to_site": "pi_amino",
+      "linker": "xten-16"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-ABEmax",
+      "second": "huangcp-CP1012-ABEmax",
+      "observed_shift": 2,
+      "predicted_shift": 1,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "n_terminal",
+      "to_site": "cp1012",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-ABEmax",
+      "second": "huangcp-CP1028-ABEmax",
+      "observed_shift": 2,
+      "predicted_shift": 5,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "n_terminal",
+      "to_site": "cp1028",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-ABEmax",
+      "second": "huangcp-CP1041-ABEmax",
+      "observed_shift": 2,
+      "predicted_shift": 2,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "n_terminal",
+      "to_site": "cp1041",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-ABEmax",
+      "second": "huangcp-CP1249-ABEmax",
+      "observed_shift": 2,
+      "predicted_shift": 5,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "n_terminal",
+      "to_site": "cp1249",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1012-ABEmax",
+      "second": "huangcp-CP1028-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 4,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1012",
+      "to_site": "cp1028",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1012-ABEmax",
+      "second": "huangcp-CP1041-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 1,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1012",
+      "to_site": "cp1041",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1012-ABEmax",
+      "second": "huangcp-CP1249-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 4,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1012",
+      "to_site": "cp1249",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1028-ABEmax",
+      "second": "huangcp-CP1041-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": -3,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1028",
+      "to_site": "cp1041",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1028-ABEmax",
+      "second": "huangcp-CP1249-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 0,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1028",
+      "to_site": "cp1249",
+      "linker": "xten-32"
+    },
+    {
+      "source_key": "huangcp",
+      "first": "huangcp-CP1041-ABEmax",
+      "second": "huangcp-CP1249-ABEmax",
+      "observed_shift": 0,
+      "predicted_shift": 3,
+      "still_differing": [
+        "construct name"
+      ],
+      "from_site": "cp1041",
+      "to_site": "cp1249",
+      "linker": "xten-32"
+    }
+  ],
+  "relaxed_length_contrasts": [
+    {
+      "source_key": "tan2019",
+      "first": "tan2019-papap-5",
+      "second": "tan2019-papapap-7",
+      "observed_shift": 0,
+      "predicted_shift": -1,
+      "still_differing": [
+        "construct name"
+      ],
+      "site": "n_terminal",
+      "from_linker": "polyproline-5",
+      "to_linker": "polyproline-7",
+      "length_change": 2
+    }
+  ],
+  "summaries": [
+    {
+      "contrast": "attachment site",
+      "n_pairs": 10,
+      "studies": 1,
+      "mean_absolute_observed_shift": 0.8,
+      "mean_absolute_predicted_shift": 2.8,
+      "max_absolute_observed_shift": 2.0,
+      "max_absolute_predicted_shift": 5.0,
+      "pairs_with_observed_shift": 4,
+      "pairs_with_predicted_shift": 9,
+      "agree_in_direction": 5
+    },
+    {
+      "contrast": "contour length",
+      "n_pairs": 1,
+      "studies": 1,
+      "mean_absolute_observed_shift": 0.0,
+      "mean_absolute_predicted_shift": 1.0,
+      "max_absolute_observed_shift": 0.0,
+      "max_absolute_predicted_shift": 1.0,
+      "pairs_with_observed_shift": 0,
+      "pairs_with_predicted_shift": 1,
+      "agree_in_direction": 0
+    }
+  ],
+  "relaxed_summaries": [
+    {
+      "contrast": "attachment site",
+      "n_pairs": 11,
+      "studies": 2,
+      "mean_absolute_observed_shift": 1.0,
+      "mean_absolute_predicted_shift": 3.090909090909091,
+      "max_absolute_observed_shift": 3.0,
+      "max_absolute_predicted_shift": 6.0,
+      "pairs_with_observed_shift": 5,
+      "pairs_with_predicted_shift": 10,
+      "agree_in_direction": 6
+    },
+    {
+      "contrast": "contour length",
+      "n_pairs": 1,
+      "studies": 1,
+      "mean_absolute_observed_shift": 0.0,
+      "mean_absolute_predicted_shift": 1.0,
+      "max_absolute_observed_shift": 0.0,
+      "max_absolute_predicted_shift": 1.0,
+      "pairs_with_observed_shift": 0,
+      "pairs_with_predicted_shift": 1,
+      "agree_in_direction": 0
+    }
+  ],
+  "length_series": [
+    {
+      "source_key": "bepigs2019",
+      "anchor_site": "pi_amino",
+      "composition": "xten",
+      "effector": "apobec1_inserted",
+      "lengths": [
+        8,
+        16
+      ],
+      "predicted_modes": [
+        10,
+        11
+      ],
+      "observed_modes": [
+        null,
+        9
+      ],
+      "predicted_spread": 1
+    },
+    {
+      "source_key": "komor2016",
+      "anchor_site": "n_terminal",
+      "composition": "gs",
+      "effector": "apobec1",
+      "lengths": [
+        3,
+        21
+      ],
+      "predicted_modes": [
+        5,
+        5
+      ],
+      "observed_modes": [
+        null,
+        null
+      ],
+      "predicted_spread": 0
+    },
+    {
+      "source_key": "tan2019",
+      "anchor_site": "n_terminal",
+      "composition": "polyproline",
+      "effector": "apobec1",
+      "lengths": [
+        3,
+        5,
+        7
+      ],
+      "predicted_modes": [
+        6,
+        6,
+        5
+      ],
+      "observed_modes": [
+        null,
+        6,
+        6
+      ],
+      "predicted_spread": 1
+    }
+  ]
+}

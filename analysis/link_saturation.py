@@ -124,7 +124,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"  {row['entry_id']}")
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as handle:
+    with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(
             {
                 "fitted_alpha": fitted.link_alpha,

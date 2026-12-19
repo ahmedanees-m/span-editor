@@ -2,20 +2,18 @@ cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "SPAN: a geometric model of effector tethering in R-loop genome editors"
 abstract: >-
-  A geometric model of effector tethering in R-loop genome editors. Editing
-  windows are computed from linker statistics, steric occlusion and R-loop
-  geometry, with parameters fitted on terminal-fusion SpCas9 architectures and
-  held fixed across orthologs.
+  A geometric model of effector tethering in R-loop genome editors. A
+  geometrically accessible editing window is computed from linker statistics,
+  steric occlusion, R-loop geometry and an intrinsic motif term, with three
+  parameters fitted on two terminal-fusion SpCas9 profiles and held fixed across
+  orthologs.
 type: software
-version: 0.1.0
-doi: 10.5281/zenodo.22736738
-date-released: 2026-09-13
+version: 0.2.0
+doi: 10.5281/zenodo.22736737
+date-released: 2026-12-18
 license: MIT
 repository-code: https://github.com/ahmedanees-m/span-editor
 identifiers:
-  - type: doi
-    value: 10.5281/zenodo.22736738
-    description: Archived release, version 0.1.0
   - type: doi
     value: 10.5281/zenodo.22736737
     description: Concept DOI, always resolving to the latest version

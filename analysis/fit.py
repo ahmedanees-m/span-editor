@@ -102,7 +102,7 @@ def main(argv: list[str] | None = None) -> int:
     result = fit_parameters(model, contexts, radii, persistences, alphas, n_jobs=args.jobs)
     fitted = result.parameters
 
-    fitted = {
+    state = {
         "fitted": fitted.as_dict(),
         "saturation_index": float(fitted.link_alpha * scale),
         "peak_capture_probability": float(scale),
@@ -113,13 +113,13 @@ def main(argv: list[str] | None = None) -> int:
         "recorded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
     args.fitted.write_text(
-        yaml.safe_dump(fitted, sort_keys=False, default_flow_style=False), encoding="utf-8"
+        yaml.safe_dump(state, sort_keys=False, default_flow_style=False), encoding="utf-8"
     )
 
     record = write_fit_record([args.params, args.assigned, args.fitted], args.fit_record)
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as handle:
+    with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
         json.dump({**result.as_dict(), "fit_record": record}, handle, indent=2)
         handle.write("\n")
 

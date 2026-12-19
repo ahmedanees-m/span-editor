@@ -12,109 +12,20 @@ import argparse
 import json
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
-from dataclasses import replace
 from functools import partial
 from pathlib import Path
 
 import numpy as np
 import yaml
 
+from span_editor.invert import (
+    ENUMERATION_COMPOSITIONS as COMPOSITIONS,
+    ENUMERATION_LENGTHS as LENGTHS,
+    WINDOW_THRESHOLD as THRESHOLD,
+    anchor_sites as sites_for,
+    scan_attachment_site as scan_site,
+)
 from span_editor.io import load_assigned_inputs, load_parameters, read_corpus
-from span_editor.model import SpanModel, build_context
-from span_editor.tether import TetherSampler
-
-LENGTHS = (4, 8, 12, 16, 24, 32, 48)
-COMPOSITIONS = ("xten", "polyproline", "helical")
-THRESHOLD = 0.5
-
-
-def sites_for(assigned, accession: str) -> list[str]:
-    settings = assigned.structure_geometry.get(accession, {})
-    return sorted((settings.get("anchor_sites") or {}))
-
-
-def template(entry, site: str):
-    """The entry as a terminal fusion at one attachment site.
-
-    A search over where to attach asks for one connection, so an entry that
-    carries two is reduced to the first. Insertions are therefore proposed as
-    single-ended fusions and would need a second specification before they could
-    be built.
-    """
-    return replace(
-        entry,
-        entry_id=f"{entry.entry_id}@{site}",
-        anchor_site=site,
-        return_site="",
-        return_residues=0,
-        effector=entry.effector.replace("_inserted", ""),
-    )
-
-
-def scan_site(
-    site: str,
-    reference,
-    assigned,
-    parameters,
-    structures: Path,
-    target_surviving: int,
-    threshold: float,
-    seed: int | None = None,
-) -> list[dict]:
-    """Every composition and contour length at one attachment site.
-
-    One worker holds one site, so the occupancy map and the substrate ensemble
-    are built once and shared across the whole scan at that site.
-    """
-    sampler = TetherSampler(
-        compositions=assigned.compositions,
-        n_chains=assigned.sampling.get("tether_chains", 20000),
-        seed=assigned.sampling.get("seed", 0) if seed is None else seed,
-        target_surviving=target_surviving,
-    )
-    model = SpanModel(sampler)
-    try:
-        context = build_context(template(reference, site), assigned, structures)
-    except (ValueError, FileNotFoundError) as error:
-        return [{"site": site, "buildable": False, "reason": str(error), "composition": "", "length": 0}]
-
-    rows = []
-    for composition in COMPOSITIONS:
-        for length in LENGTHS:
-            trial = replace(
-                context,
-                entry=replace(
-                    context.entry,
-                    linker_residues=length,
-                    linker_composition=composition,
-                ),
-                _ensembles=context._ensembles,
-            )
-            try:
-                profile = model.predict(trial, parameters).normalised()
-            except RuntimeError as error:
-                rows.append(
-                    {
-                        "site": site,
-                        "composition": composition,
-                        "length": length,
-                        "buildable": False,
-                        "reason": str(error),
-                    }
-                )
-                continue
-            rows.append(
-                {
-                    "site": site,
-                    "composition": composition,
-                    "length": length,
-                    "buildable": True,
-                    "mode": int(profile.mode),
-                    "window": list(profile.window(threshold)),
-                    "width": int(profile.width(threshold)),
-                }
-            )
-    return rows
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -364,7 +275,7 @@ def main(argv: list[str] | None = None) -> int:
         "consistent_set_narrower_with_width": identified_with_width,
     }
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as handle:
+    with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(report, handle, indent=2)
         handle.write("\n")
     return 0

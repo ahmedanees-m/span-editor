@@ -116,11 +116,10 @@ class DistanceStericsBaseline(Baseline):
     rather than a sampled ensemble, and a nucleotide is edited when it sits at
     that distance.
 
-    An earlier version asked only whether a nucleotide was closer than a fitted
-    reach. That is not the same claim and it is not a fair one: everything
-    inside the reach ties at the top, the profile is a plateau rather than a
-    window, and its mode is the midpoint of the plateau rather than a
-    prediction. It scored zero for that reason rather than on the merits.
+    A one-sided rule, asking only whether a nucleotide falls within a fitted
+    reach, would not be a fair competitor: everything inside the reach ties at
+    the top, so the profile is a plateau rather than a window and its mode is
+    the midpoint of the plateau rather than a prediction.
 
     A distance rule places the effector at a distance, so the band is two-sided
     and its width is fitted alongside its centre. Three quantities are fitted

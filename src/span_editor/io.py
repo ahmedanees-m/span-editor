@@ -347,7 +347,7 @@ def write_fit_record(paths: list[Path | str], output: Path | str) -> dict:
         "files": {str(path): sha256_of(path) for path in paths},
     }
     Path(output).parent.mkdir(parents=True, exist_ok=True)
-    with open(output, "w", encoding="utf-8") as handle:
+    with open(output, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(record, handle, indent=2, sort_keys=True)
         handle.write("\n")
     return record

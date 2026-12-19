@@ -1,7 +1,6 @@
 # Search bounds and the conventions the fit runs under. This file is written by
 # hand. The fitted values themselves land in configs/fitted.yaml, which the fit
 # writes, so that machine output never overwrites the reasoning recorded here.
-# Both files are hashed into the fit record together.
 #
 # Three parameters are fitted. The ceiling is four; beyond that the model is
 # fitting noise. The values below are the starting point.

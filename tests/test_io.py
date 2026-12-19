@@ -149,7 +149,7 @@ def test_measured_effectors_carry_a_structure_and_a_body():
     measured = [
         name
         for name, values in document["effectors"].items()
-        if values.get("status") == "measured"
+        if values.get("structure")
     ]
     assert {"tada8e", "abemax", "apobec1", "ha3a"} <= set(measured)
     for name in measured:

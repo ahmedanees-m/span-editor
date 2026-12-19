@@ -3,7 +3,7 @@ WORKBOOK ?= corpus/af4.xlsx
 WORKDIR ?= $(CURDIR)
 DOCKER  ?= docker run --rm -v $(WORKDIR):/work -w /work -u $(shell id -u):$(shell id -g) -e MPLCONFIGDIR=/tmp/matplotlib $(IMAGE)
 
-.PHONY: image shell test count power calibration recovery structures substrate curate context fit link evaluate transfer invert residuals connector tale ortholog provenance pairing sensitivity bubble confinement leaveout stability margin substitution construct geometry scene clean
+.PHONY: image shell test count sources power calibration recovery structures substrate curate context fit link evaluate transfer invert residuals connector tale ortholog pairing sensitivity bubble confinement leaveout stability margin substitution construct geometry scene stratified matched width motif robustness band depositions clean
 
 image:
 	docker build -t $(IMAGE) docker
@@ -16,6 +16,9 @@ test:
 
 count:
 	$(DOCKER) python analysis/count_sources.py
+
+sources:
+	$(DOCKER) python analysis/source_reconciliation.py --table results/source_reconciliation.csv
 
 power:
 	$(DOCKER) python analysis/power_sim.py
@@ -125,6 +128,27 @@ bias:
 
 composition:
 	$(DOCKER) python analysis/composition_sensitivity.py
+
+stratified:
+	$(DOCKER) python analysis/study_stratified.py
+
+matched:
+	$(DOCKER) python analysis/matched_contrasts.py
+
+width:
+	$(DOCKER) python analysis/width_evaluation.py
+
+motif:
+	$(DOCKER) python analysis/motif_sensitivity.py
+
+robustness:
+	$(DOCKER) python analysis/substrate_robustness.py --jobs 15
+
+band:
+	$(DOCKER) python analysis/composition_band_invert.py --jobs 8
+
+depositions:
+	$(DOCKER) python analysis/structure_substitution.py
 
 clean:
 	rm -rf cache results/*.json .pytest_cache

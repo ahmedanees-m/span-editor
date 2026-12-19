@@ -1,0 +1,782 @@
+{
+  "reference": "5F9R",
+  "spacer_length": 20,
+  "sites": {
+    "n_terminal": 3,
+    "c_terminal": 1364,
+    "hnh_amino": 793,
+    "hnh_carboxy": 919,
+    "ruvc_amino": 1054,
+    "ruvc_carboxy": 1055,
+    "pi_amino": 1246,
+    "pi_carboxy": 1247,
+    "cp1012": 1012,
+    "cp1028": 1028,
+    "cp1041": 1041,
+    "cp1249": 1249,
+    "cp1300": 1300
+  },
+  "reference_strand_positions": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "comparisons": [
+    {
+      "accession": "4OO8",
+      "protein_chain": "A",
+      "aligned_pairs": 1299,
+      "core_rmsd": 7.547430038452148,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 3.9590186936576153,
+        "cp1012": 1.9202630614363139,
+        "cp1028": null,
+        "cp1041": 7.818923496968302,
+        "cp1249": 5.191300300089731,
+        "cp1300": 7.679058789166454,
+        "hnh_amino": 14.326398226361354,
+        "hnh_carboxy": 20.379965051920443,
+        "n_terminal": 2.4919384548953825,
+        "pi_amino": null,
+        "pi_carboxy": null,
+        "ruvc_amino": null,
+        "ruvc_carboxy": null
+      },
+      "max_site_displacement": 20.379965051920443,
+      "median_site_displacement": 6.435179544628093,
+      "sites_not_resolved": [
+        "cp1028",
+        "pi_amino",
+        "pi_carboxy",
+        "ruvc_amino",
+        "ruvc_carboxy"
+      ],
+      "strand_positions_resolved": [],
+      "strand_positions_shared": [],
+      "distance_change": {}
+    },
+    {
+      "accession": "4UN3",
+      "protein_chain": "B",
+      "aligned_pairs": 1306,
+      "core_rmsd": 7.638854026794434,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 2.082891870232558,
+        "cp1012": 1.2868294630580184,
+        "cp1028": null,
+        "cp1041": 5.546115181055366,
+        "cp1249": null,
+        "cp1300": 3.7773334754534766,
+        "hnh_amino": 17.530122554019876,
+        "hnh_carboxy": 21.413002102045084,
+        "n_terminal": null,
+        "pi_amino": null,
+        "pi_carboxy": null,
+        "ruvc_amino": null,
+        "ruvc_carboxy": null
+      },
+      "max_site_displacement": 21.413002102045084,
+      "median_site_displacement": 4.661724328254421,
+      "sites_not_resolved": [
+        "cp1028",
+        "cp1249",
+        "n_terminal",
+        "pi_amino",
+        "pi_carboxy",
+        "ruvc_amino",
+        "ruvc_carboxy"
+      ],
+      "strand_positions_resolved": [],
+      "strand_positions_shared": [],
+      "distance_change": {}
+    },
+    {
+      "accession": "6O0X",
+      "protein_chain": "A",
+      "aligned_pairs": 1110,
+      "core_rmsd": 2.4228508472442627,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 3.622657412340377,
+        "cp1012": null,
+        "cp1028": null,
+        "cp1041": null,
+        "cp1249": 4.641521352641528,
+        "cp1300": 4.373163464261009,
+        "hnh_amino": null,
+        "hnh_carboxy": null,
+        "n_terminal": 1.966498095399632,
+        "pi_amino": 4.210727046467221,
+        "pi_carboxy": 4.903417132815352,
+        "ruvc_amino": null,
+        "ruvc_carboxy": null
+      },
+      "max_site_displacement": 4.903417132815352,
+      "median_site_displacement": 4.291945255364115,
+      "sites_not_resolved": [
+        "cp1012",
+        "cp1028",
+        "cp1041",
+        "hnh_amino",
+        "hnh_carboxy",
+        "ruvc_amino",
+        "ruvc_carboxy"
+      ],
+      "strand_positions_resolved": [
+        20
+      ],
+      "strand_positions_shared": [
+        20
+      ],
+      "distance_change": {
+        "c_terminal": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.11949528807613774,
+          "mean_change": 0.11949528807613774
+        },
+        "cp1012": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.4974261077190008,
+          "mean_change": 1.4974261077190008
+        },
+        "cp1028": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.244431859757924,
+          "mean_change": 1.244431859757924
+        },
+        "cp1041": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.249310957887971,
+          "mean_change": 1.249310957887971
+        },
+        "cp1249": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.6512540013311323,
+          "mean_change": 0.6512540013311323
+        },
+        "cp1300": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.25284512867511566,
+          "mean_change": 0.25284512867511566
+        },
+        "hnh_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.6318767202062503,
+          "mean_change": 0.6318767202062503
+        },
+        "hnh_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.368510871831262,
+          "mean_change": 1.368510871831262
+        },
+        "n_terminal": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.159458741811747,
+          "mean_change": 1.159458741811747
+        },
+        "pi_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.7960289008089347,
+          "mean_change": 0.7960289008089347
+        },
+        "pi_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.8215664823980546,
+          "mean_change": 0.8215664823980546
+        },
+        "ruvc_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.0979436297095688,
+          "mean_change": 1.0979436297095688
+        },
+        "ruvc_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.0451144769621763,
+          "mean_change": 1.0451144769621763
+        }
+      }
+    },
+    {
+      "accession": "6O0Y",
+      "protein_chain": "A",
+      "aligned_pairs": 1144,
+      "core_rmsd": 5.017784118652344,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 2.8136238410170464,
+        "cp1012": null,
+        "cp1028": null,
+        "cp1041": null,
+        "cp1249": 2.2108336163314752,
+        "cp1300": 3.934169797897534,
+        "hnh_amino": 11.31668729411076,
+        "hnh_carboxy": 2.958977635195618,
+        "n_terminal": 2.1493905117661156,
+        "pi_amino": 1.250395101283638,
+        "pi_carboxy": 1.3433489616093182,
+        "ruvc_amino": null,
+        "ruvc_carboxy": null
+      },
+      "max_site_displacement": 11.31668729411076,
+      "median_site_displacement": 2.512228728674261,
+      "sites_not_resolved": [
+        "cp1012",
+        "cp1028",
+        "cp1041",
+        "ruvc_amino",
+        "ruvc_carboxy"
+      ],
+      "strand_positions_resolved": [
+        20
+      ],
+      "strand_positions_shared": [
+        20
+      ],
+      "distance_change": {
+        "c_terminal": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.3650261145664615,
+          "mean_change": 0.3650261145664615
+        },
+        "cp1012": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.1059527889246823,
+          "mean_change": 0.1059527889246823
+        },
+        "cp1028": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.6481547889551464,
+          "mean_change": 0.6481547889551464
+        },
+        "cp1041": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.886374435748948,
+          "mean_change": 0.886374435748948
+        },
+        "cp1249": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.4629651828629093,
+          "mean_change": 1.4629651828629093
+        },
+        "cp1300": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.6512736831107695,
+          "mean_change": 1.6512736831107695
+        },
+        "hnh_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.5134209869487236,
+          "mean_change": 0.5134209869487236
+        },
+        "hnh_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.1784374124548762,
+          "mean_change": 0.1784374124548762
+        },
+        "n_terminal": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.4130642798766786,
+          "mean_change": 0.4130642798766786
+        },
+        "pi_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.3527164294893623,
+          "mean_change": 1.3527164294893623
+        },
+        "pi_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.349758376441926,
+          "mean_change": 1.349758376441926
+        },
+        "ruvc_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.0509339935964803,
+          "mean_change": 1.0509339935964803
+        },
+        "ruvc_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.1297300527669378,
+          "mean_change": 1.1297300527669378
+        }
+      }
+    },
+    {
+      "accession": "6O0Z",
+      "protein_chain": "A",
+      "aligned_pairs": 1286,
+      "core_rmsd": 10.00894832611084,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 3.2797518815958138,
+        "cp1012": null,
+        "cp1028": null,
+        "cp1041": 5.928146474017887,
+        "cp1249": 6.00206553241706,
+        "cp1300": 6.0542196502946215,
+        "hnh_amino": 15.861800901492687,
+        "hnh_carboxy": 23.354081934611504,
+        "n_terminal": 2.3762924127811984,
+        "pi_amino": 6.245255658233622,
+        "pi_carboxy": 6.262056928607871,
+        "ruvc_amino": 13.119100229367977,
+        "ruvc_carboxy": 13.32287817367079
+      },
+      "max_site_displacement": 23.354081934611504,
+      "median_site_displacement": 6.245255658233622,
+      "sites_not_resolved": [
+        "cp1012",
+        "cp1028"
+      ],
+      "strand_positions_resolved": [
+        20
+      ],
+      "strand_positions_shared": [
+        20
+      ],
+      "distance_change": {
+        "c_terminal": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.15456335951425615,
+          "mean_change": 0.15456335951425615
+        },
+        "cp1012": {
+          "positions": [
+            20
+          ],
+          "max_change": 3.0869177210669108,
+          "mean_change": 3.0869177210669108
+        },
+        "cp1028": {
+          "positions": [
+            20
+          ],
+          "max_change": 3.0465917527687267,
+          "mean_change": 3.0465917527687267
+        },
+        "cp1041": {
+          "positions": [
+            20
+          ],
+          "max_change": 3.4141736803550273,
+          "mean_change": 3.4141736803550273
+        },
+        "cp1249": {
+          "positions": [
+            20
+          ],
+          "max_change": 2.888483464021995,
+          "mean_change": 2.888483464021995
+        },
+        "cp1300": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.4874208838323106,
+          "mean_change": 1.4874208838323106
+        },
+        "hnh_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.5949665856360369,
+          "mean_change": 1.5949665856360369
+        },
+        "hnh_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 2.497441264694263,
+          "mean_change": 2.497441264694263
+        },
+        "n_terminal": {
+          "positions": [
+            20
+          ],
+          "max_change": 2.966650446013219,
+          "mean_change": 2.966650446013219
+        },
+        "pi_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 3.029216371151044,
+          "mean_change": 3.029216371151044
+        },
+        "pi_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 3.083589512968665,
+          "mean_change": 3.083589512968665
+        },
+        "ruvc_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 3.261060316643082,
+          "mean_change": 3.261060316643082
+        },
+        "ruvc_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 3.255310688369775,
+          "mean_change": 3.255310688369775
+        }
+      }
+    },
+    {
+      "accession": "6VPC",
+      "protein_chain": "B",
+      "aligned_pairs": 1332,
+      "core_rmsd": 7.346984386444092,
+      "numbering_offset": 197,
+      "site_displacement": {
+        "c_terminal": 2.6323214754146664,
+        "cp1012": 2.9819313200764244,
+        "cp1028": 4.326648181647015,
+        "cp1041": 4.492948246831714,
+        "cp1249": 6.850279783395561,
+        "cp1300": 5.405614906625227,
+        "hnh_amino": 21.59844882064414,
+        "hnh_carboxy": null,
+        "n_terminal": null,
+        "pi_amino": 5.8474994533421905,
+        "pi_carboxy": 5.721367989434938,
+        "ruvc_amino": 12.672893137161598,
+        "ruvc_carboxy": 12.996946913263779
+      },
+      "max_site_displacement": 21.59844882064414,
+      "median_site_displacement": 5.721367989434938,
+      "sites_not_resolved": [
+        "hnh_carboxy",
+        "n_terminal"
+      ],
+      "strand_positions_resolved": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        20
+      ],
+      "strand_positions_shared": [
+        20
+      ],
+      "distance_change": {
+        "c_terminal": {
+          "positions": [
+            20
+          ],
+          "max_change": 4.306311425941097,
+          "mean_change": 4.306311425941097
+        },
+        "cp1012": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.44646039116748426,
+          "mean_change": 0.44646039116748426
+        },
+        "cp1028": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.9018433256095761,
+          "mean_change": 1.9018433256095761
+        },
+        "cp1041": {
+          "positions": [
+            20
+          ],
+          "max_change": 0.7684259830521469,
+          "mean_change": 0.7684259830521469
+        },
+        "cp1249": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.7247143812549197,
+          "mean_change": 1.7247143812549197
+        },
+        "cp1300": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.3976601521243488,
+          "mean_change": 1.3976601521243488
+        },
+        "hnh_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 3.8818086945540813,
+          "mean_change": 3.8818086945540813
+        },
+        "hnh_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.2093400466517394,
+          "mean_change": 1.2093400466517394
+        },
+        "n_terminal": {
+          "positions": [
+            20
+          ],
+          "max_change": 2.309281902218167,
+          "mean_change": 2.309281902218167
+        },
+        "pi_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.7256872316467735,
+          "mean_change": 1.7256872316467735
+        },
+        "pi_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.5830074153318847,
+          "mean_change": 1.5830074153318847
+        },
+        "ruvc_amino": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.5323874106645121,
+          "mean_change": 1.5323874106645121
+        },
+        "ruvc_carboxy": {
+          "positions": [
+            20
+          ],
+          "max_change": 1.4997459838298113,
+          "mean_change": 1.4997459838298113
+        }
+      }
+    },
+    {
+      "accession": "7S38",
+      "protein_chain": "P",
+      "aligned_pairs": 1353,
+      "core_rmsd": 10.796528816223145,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 2.280429450655809,
+        "cp1012": 4.196000522899444,
+        "cp1028": 21.88493386176611,
+        "cp1041": 2.8576740438541286,
+        "cp1249": 2.5919243331536164,
+        "cp1300": 3.880004144372225,
+        "hnh_amino": 8.755999252778864,
+        "hnh_carboxy": 22.677628575951633,
+        "n_terminal": 2.327953395316019,
+        "pi_amino": 3.670987578176765,
+        "pi_carboxy": 3.3809764043745476,
+        "ruvc_amino": 5.93469766401874,
+        "ruvc_carboxy": 6.013974774729733
+      },
+      "max_site_displacement": 22.677628575951633,
+      "median_site_displacement": 3.880004144372225,
+      "sites_not_resolved": [],
+      "strand_positions_resolved": [],
+      "strand_positions_shared": [],
+      "distance_change": {}
+    },
+    {
+      "accession": "7Z4C",
+      "protein_chain": "B",
+      "aligned_pairs": 1354,
+      "core_rmsd": 11.095466613769531,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 1.9375416652500503,
+        "cp1012": 4.218844640344216,
+        "cp1028": 23.067201953919444,
+        "cp1041": 2.2410495329648574,
+        "cp1249": 1.3263279137669444,
+        "cp1300": 1.9111859548690149,
+        "hnh_amino": 9.849136603914966,
+        "hnh_carboxy": 23.196543161538365,
+        "n_terminal": 2.5106888556544806,
+        "pi_amino": 1.5720374520518976,
+        "pi_carboxy": 2.0620948674760857,
+        "ruvc_amino": 7.23254325111362,
+        "ruvc_carboxy": 7.071981007788102
+      },
+      "max_site_displacement": 23.196543161538365,
+      "median_site_displacement": 2.5106888556544806,
+      "sites_not_resolved": [],
+      "strand_positions_resolved": [],
+      "strand_positions_shared": [],
+      "distance_change": {}
+    },
+    {
+      "accession": "7Z4E",
+      "protein_chain": "B",
+      "aligned_pairs": 1354,
+      "core_rmsd": 10.346776008605957,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 2.505550840483658,
+        "cp1012": 1.0757268187641393,
+        "cp1028": 22.35829893049795,
+        "cp1041": 4.8687597234317845,
+        "cp1249": 5.2452467467006345,
+        "cp1300": 4.970347579721227,
+        "hnh_amino": 15.31804133333521,
+        "hnh_carboxy": 22.358119446199318,
+        "n_terminal": 2.1917825414091956,
+        "pi_amino": 4.555363459476785,
+        "pi_carboxy": 5.206351970375481,
+        "ruvc_amino": 11.64493656479287,
+        "ruvc_carboxy": 11.820748137578818
+      },
+      "max_site_displacement": 22.35829893049795,
+      "median_site_displacement": 5.206351970375481,
+      "sites_not_resolved": [],
+      "strand_positions_resolved": [],
+      "strand_positions_shared": [],
+      "distance_change": {}
+    },
+    {
+      "accession": "7Z4G",
+      "protein_chain": "B",
+      "aligned_pairs": 1185,
+      "core_rmsd": 4.830911159515381,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 3.7414929130884973,
+        "cp1012": null,
+        "cp1028": null,
+        "cp1041": 4.848669793351124,
+        "cp1249": 6.144243990704101,
+        "cp1300": 5.389976605479852,
+        "hnh_amino": null,
+        "hnh_carboxy": 23.62609294578267,
+        "n_terminal": 1.842101161934991,
+        "pi_amino": null,
+        "pi_carboxy": null,
+        "ruvc_amino": 12.791756365923145,
+        "ruvc_carboxy": 13.435372282778935
+      },
+      "max_site_displacement": 23.62609294578267,
+      "median_site_displacement": 5.767110298091977,
+      "sites_not_resolved": [
+        "cp1012",
+        "cp1028",
+        "hnh_amino",
+        "pi_amino",
+        "pi_carboxy"
+      ],
+      "strand_positions_resolved": [],
+      "strand_positions_shared": [],
+      "distance_change": {}
+    },
+    {
+      "accession": "7Z4H",
+      "protein_chain": "B",
+      "aligned_pairs": 1331,
+      "core_rmsd": 9.732577323913574,
+      "numbering_offset": 0,
+      "site_displacement": {
+        "c_terminal": 3.1316812764446147,
+        "cp1012": 3.7025833460531046,
+        "cp1028": null,
+        "cp1041": 6.332203135753607,
+        "cp1249": 7.1630082283051335,
+        "cp1300": 6.69517660568889,
+        "hnh_amino": 15.456577548099908,
+        "hnh_carboxy": 22.31805379618297,
+        "n_terminal": 3.7822810437154706,
+        "pi_amino": null,
+        "pi_carboxy": null,
+        "ruvc_amino": 13.29732373628742,
+        "ruvc_carboxy": 14.042619019842032
+      },
+      "max_site_displacement": 22.31805379618297,
+      "median_site_displacement": 6.929092416997012,
+      "sites_not_resolved": [
+        "cp1028",
+        "pi_amino",
+        "pi_carboxy"
+      ],
+      "strand_positions_resolved": [],
+      "strand_positions_shared": [],
+      "distance_change": {}
+    }
+  ],
+  "median_site_displacement": 5.191300300089731,
+  "max_site_displacement": 23.62609294578267,
+  "max_distance_change": 4.306311425941097
+}

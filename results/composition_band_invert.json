@@ -1,0 +1,474 @@
+{
+  "reference_entry": "hnhx-ABEmax7.10",
+  "sites": [
+    "c_terminal",
+    "cp1012",
+    "cp1028",
+    "cp1041",
+    "cp1249",
+    "cp1300",
+    "hnh_amino",
+    "hnh_carboxy",
+    "n_terminal",
+    "pi_amino",
+    "pi_carboxy",
+    "ruvc_amino",
+    "ruvc_carboxy"
+  ],
+  "lengths": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "compositions": [
+    "xten",
+    "polyproline",
+    "helical"
+  ],
+  "threshold": 0.5,
+  "target_surviving": 1500,
+  "baseline": "results/inversion.json",
+  "parameters": {
+    "capture_radius": 22.0,
+    "ssdna_persistence": 22.0,
+    "link_alpha": 588.2841016079846
+  },
+  "runs": [
+    {
+      "composition": "xten",
+      "persistence": 4.5,
+      "is_assigned": false,
+      "buildable": 182,
+      "buildable_in_class": 85,
+      "reachable": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reachable_in_class": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unreachable": [
+        1,
+        2,
+        3,
+        4,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "density": {
+        "5": 10,
+        "6": 31,
+        "7": 14,
+        "8": 8,
+        "9": 22,
+        "10": 67,
+        "11": 23,
+        "12": 7
+      }
+    },
+    {
+      "composition": "xten",
+      "persistence": 6.4,
+      "is_assigned": true,
+      "buildable": 185,
+      "buildable_in_class": 88,
+      "reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reachable_in_class": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unreachable": [
+        1,
+        2,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "density": {
+        "3": 1,
+        "4": 1,
+        "5": 12,
+        "6": 31,
+        "7": 13,
+        "8": 8,
+        "9": 21,
+        "10": 70,
+        "11": 21,
+        "12": 7
+      }
+    },
+    {
+      "composition": "polyproline",
+      "persistence": 20.0,
+      "is_assigned": false,
+      "buildable": 184,
+      "buildable_in_class": 89,
+      "reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reachable_in_class": [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unreachable": [
+        1,
+        2,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "density": {
+        "3": 3,
+        "4": 1,
+        "5": 9,
+        "6": 27,
+        "7": 14,
+        "8": 2,
+        "9": 19,
+        "10": 84,
+        "11": 23,
+        "12": 2
+      }
+    },
+    {
+      "composition": "polyproline",
+      "persistence": 44.0,
+      "is_assigned": true,
+      "buildable": 185,
+      "buildable_in_class": 90,
+      "reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reachable_in_class": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unreachable": [
+        1,
+        2,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "density": {
+        "3": 1,
+        "4": 1,
+        "5": 12,
+        "6": 31,
+        "7": 13,
+        "8": 8,
+        "9": 21,
+        "10": 70,
+        "11": 21,
+        "12": 7
+      }
+    },
+    {
+      "composition": "polyproline",
+      "persistence": 130.0,
+      "is_assigned": false,
+      "buildable": 185,
+      "buildable_in_class": 90,
+      "reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reachable_in_class": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "unreachable": [
+        1,
+        2,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "density": {
+        "3": 1,
+        "4": 1,
+        "5": 16,
+        "6": 23,
+        "7": 14,
+        "8": 8,
+        "9": 21,
+        "10": 81,
+        "11": 18,
+        "12": 2
+      }
+    },
+    {
+      "composition": "helical",
+      "persistence": 150.0,
+      "is_assigned": false,
+      "buildable": 185,
+      "buildable_in_class": 7,
+      "reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reachable_in_class": [
+        7,
+        9
+      ],
+      "unreachable": [
+        1,
+        2,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "density": {
+        "3": 1,
+        "4": 1,
+        "5": 12,
+        "6": 31,
+        "7": 14,
+        "8": 7,
+        "9": 21,
+        "10": 70,
+        "11": 21,
+        "12": 7
+      }
+    },
+    {
+      "composition": "helical",
+      "persistence": 180.0,
+      "is_assigned": true,
+      "buildable": 185,
+      "buildable_in_class": 7,
+      "reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reachable_in_class": [
+        8,
+        9
+      ],
+      "unreachable": [
+        1,
+        2,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "density": {
+        "3": 1,
+        "4": 1,
+        "5": 12,
+        "6": 31,
+        "7": 13,
+        "8": 8,
+        "9": 21,
+        "10": 70,
+        "11": 21,
+        "12": 7
+      }
+    },
+    {
+      "composition": "helical",
+      "persistence": 250.0,
+      "is_assigned": false,
+      "buildable": 185,
+      "buildable_in_class": 7,
+      "reachable": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "reachable_in_class": [
+        6,
+        7,
+        9
+      ],
+      "unreachable": [
+        1,
+        2,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "density": {
+        "3": 1,
+        "4": 1,
+        "5": 12,
+        "6": 32,
+        "7": 14,
+        "8": 7,
+        "9": 20,
+        "10": 70,
+        "11": 21,
+        "12": 7
+      }
+    }
+  ],
+  "unreachable_in_every_run": [
+    1,
+    2,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "reachable_in_every_run": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "boundary_positions": [
+    3,
+    4
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "composition": "gs",
+  "assigned": 4.5,
+  "band": [
+    4.5,
+    4.8
+  ],
+  "values": [
+    4.5,
+    4.6,
+    4.7,
+    4.8
+  ],
+  "entries": [
+    {
+      "entry_id": "hnhx-ABEmax7.10-inserted",
+      "observed_mode": 10,
+      "modes": {
+        "4.5": 19,
+        "4.6": 19,
+        "4.7": 19,
+        "4.8": 19
+      },
+      "mode_spread": 0
+    }
+  ],
+  "median_mode_spread": 0,
+  "max_mode_spread": 0
+}

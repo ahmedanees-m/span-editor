@@ -34,6 +34,13 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--composition", default="xten")
     parser.add_argument("--steps", type=int, default=4)
     parser.add_argument(
+        "--values",
+        type=float,
+        nargs="+",
+        default=None,
+        help="persistence values to walk, in place of the class's own range",
+    )
+    parser.add_argument(
         "--out", type=Path, default=Path("results/composition_sensitivity.json")
     )
     args = parser.parse_args(argv)
@@ -48,10 +55,13 @@ def main(argv: list[str] | None = None) -> int:
     ]
     composition = assigned.compositions[args.composition]
     low, high = composition.persistence_range
-    values = list(np.linspace(float(low), float(high), args.steps))
-    if float(composition.persistence) not in values:
-        values.append(float(composition.persistence))
-    values = sorted(set(round(v, 2) for v in values))
+    if args.values:
+        values = sorted({round(float(v), 2) for v in args.values})
+    else:
+        values = list(np.linspace(float(low), float(high), args.steps))
+        if float(composition.persistence) not in values:
+            values.append(float(composition.persistence))
+        values = sorted(set(round(v, 2) for v in values))
 
     print(f"{args.composition}: assigned {composition.persistence} angstrom, "
           f"band {low} to {high}")
@@ -114,7 +124,7 @@ def main(argv: list[str] | None = None) -> int:
         )
 
     args.out.parent.mkdir(parents=True, exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as handle:
+    with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
         json.dump(
             {
                 "composition": args.composition,

@@ -196,7 +196,7 @@ def read_deposited_register(
     Three checks stand in for the alignment. The nucleotides immediately beyond
     residue 1 must read as the family PAM. The residues on the PAM side must sit
     at base-pairing distance from the target strand while the protospacer
-    residues do not. And the strand must re-anneal again beyond the R-loop.
+    residues do not, and the strand must re-anneal again beyond the R-loop.
     """
     path = Path(structure_dir) / f"{accession}.cif.gz"
     block = read_block(path)
@@ -388,7 +388,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.out:
         args.out.parent.mkdir(parents=True, exist_ok=True)
-        with open(args.out, "w", encoding="utf-8") as handle:
+        with open(args.out, "w", encoding="utf-8", newline="\n") as handle:
             json.dump({"mapping": mapping.as_dict(), "geometry": geometry}, handle, indent=2)
             handle.write("\n")
     return 0

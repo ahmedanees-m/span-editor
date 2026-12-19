@@ -165,7 +165,7 @@ def main(argv=None) -> int:
             "cloud": clouds,
         },
     }
-    args.out.write_text(json.dumps(payload, indent=1), encoding="utf-8")
+    args.out.write_text(json.dumps(payload, indent=1), encoding="utf-8", newline="\n")
     print("wrote", args.out)
     print("  surviving chains", tether.surviving, "of", tether.sampled)
     print("  capture peak at index",
