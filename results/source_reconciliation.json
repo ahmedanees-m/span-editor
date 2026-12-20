@@ -52,8 +52,8 @@
   "table": [
     {
       "key": "abenw1_2026",
-      "citation": "ABE-NW1 and ABE-NW1-NL, Nat Commun 2026",
-      "doi": "",
+      "citation": "Valdez I, O'Connor I, Patel D, Gierer K, Harrington J, Ellis E, Caponetti SA, Sebra RP, Valley HC, Coote K, Mense M, Marro SG, Jiang T. A streamlined base editor engineering strategy to reduce bystander editing. Nat Commun 2025;16:8115",
+      "doi": "10.1038/s41467-025-63609-6",
       "role": "architecture",
       "tether_variation": "none",
       "readout_class": "amplicon_sequencing",
@@ -107,8 +107,8 @@
     },
     {
       "key": "iscb_family",
-      "citation": "miBE, IminiBE and SIminiBE, enIscB",
-      "doi": "",
+      "citation": "Han D, Xiao Q, Wang Y, Zhang H, Dong X, Li G, Kong X, Wang S, Song J, Zhang W, Zhou J, Bi L, Yuan Y, Shi L, Zhong N, Yang H, Zhou Y. Development of miniature base editors using engineered IscB nickase. Nat Methods 2023;20:1029-1036; and Han L, Hu Y, Mo Q, Yang H, Gu F, Bai F, Sun Y, Ma H. Engineering miniature IscB nickase for robust base editing with broad targeting range. Nat Chem Biol 2024;20:1629-1639",
+      "doi": "10.1038/s41592-023-01898-9; 10.1038/s41589-024-01670-w",
       "role": "architecture",
       "tether_variation": "compact_scaffold",
       "readout_class": "amplicon_sequencing",
@@ -140,8 +140,8 @@
     },
     {
       "key": "kuang2021",
-      "citation": "Kuang et al., 2021",
-      "doi": "",
+      "citation": "Kuang J, Lyu Q, Wang J, Cui Y, Zhao J. Advances in base editing with an emphasis on an AAV-based strategy. Methods 2021;194:56-64",
+      "doi": "10.1016/j.ymeth.2021.03.015",
       "role": "architecture",
       "tether_variation": "linker_length",
       "readout_class": "amplicon_sequencing",
@@ -217,8 +217,8 @@
     },
     {
       "key": "zhao2022",
-      "citation": "Zhao et al., 2022",
-      "doi": "",
+      "citation": "Zhao D, Qian Y, Li J, Li Z, Lai L. Highly efficient A-to-G base editing by ABE8.17 in rabbits. Mol Ther Nucleic Acids 2022;27:1156-1163",
+      "doi": "10.1016/j.omtn.2022.01.019",
       "role": "architecture",
       "tether_variation": "linker_length",
       "readout_class": "amplicon_sequencing",
@@ -338,7 +338,7 @@
     },
     {
       "key": "pallaseni2022",
-      "citation": "Pallaseni A, Peets EM, Koeppel J, Weller J, Vanderstichele T, Ho UL, Crepaldi L, van\u00a0Leeuwen J, Allen F, Parts L. Predicting base editing outcomes using position-specific sequence determinants. Nucleic Acids Res 2022;50:3551-3564",
+      "citation": "Pallaseni A, Peets EM, Koeppel J, Weller J, Vanderstichele T, Ho UL, Crepaldi L, van Leeuwen J, Allen F, Parts L. Predicting base editing outcomes using position-specific sequence determinants. Nucleic Acids Res 2022;50:3551-3564",
       "doi": "10.1093/nar/gkac161",
       "role": "profile",
       "tether_variation": "none",
