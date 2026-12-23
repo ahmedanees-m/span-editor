@@ -91,8 +91,7 @@ def main(argv: list[str] | None = None) -> int:
     persistences = np.array([6.0, 8.0, 10.0, 12.0, 15.0, 18.0, 22.0, 27.0, 33.0, 40.0])
 
     # The link is swept on its saturation index, which is the steepness times
-    # the largest capture probability at the reference radius. Sweeping the raw
-    # steepness would put the grid in the wrong place, since that probability
+    # the largest capture probability at the reference radius. The raw steepness
     # depends on the geometry rather than on the model.
     reference = float(settings["link"]["reference_radius"])
     scale = peak_occupancy(model, contexts, reference, 15.0)

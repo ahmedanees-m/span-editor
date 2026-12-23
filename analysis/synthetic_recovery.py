@@ -37,11 +37,10 @@ def add_noise(
     """Additive noise on the normalised profile, matched to replicate dispersion.
 
     The two normalisations differ in whether the noisy profile is divided by its
-    own peak. Dividing by it is what curating a window from a source figure
-    amounts to, and it is biased: the peak is one order statistic and noise
-    inflates it. Leaving the generating peak in place matches what the fit
-    assumes, so comparing the two isolates how much of any recovery error comes
-    from that step alone.
+    own peak. Dividing by the peak introduces a bias, since the peak is one order
+    statistic that noise inflates. Leaving the generating peak in place matches
+    what the fit assumes, so comparing the two isolates the error contributed by
+    that step.
     """
     normalised = profile.normalised()
     noisy = normalised.values + rng.normal(0.0, sigma, size=normalised.values.shape)

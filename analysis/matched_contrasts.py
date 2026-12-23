@@ -1,16 +1,9 @@
 """Matched within-study contrasts in attachment site and in contour length.
 
-Attachment site and contour length are not randomised across the corpus: an entry
-that moves the anchor often changes the linker, the editor or the assay at the
-same time. A pooled comparison therefore cannot separate them. This script forms
-the matched sets the corpus does support, pairing entries that share source
-study, effector, readout class, ortholog and scaffold variant, and that differ in
-exactly one of the two variables. For each pair it reports the measured shift in
-window position and the predicted shift, and it lists the covariates that still
-differ, so that what remains confounded is on the record rather than implied.
-
-Predicted modes come from the leave-one-out run, the same figures the main
-comparison uses.
+Pairs entries that share source study, effector, readout class, ortholog and
+scaffold variant and that differ in exactly one of the two variables. Reports
+the measured and the predicted shift in window position for each pair, with the
+covariates that still differ. Predicted modes come from the leave-one-out run.
 """
 
 from __future__ import annotations
@@ -30,10 +23,10 @@ MATCH_ON = ("source_key", "effector", "readout_class", "ortholog", "scaffold_var
 RELAXED_ON = ("source_key", "readout_class", "ortholog")
 REPORTED = ("editor", "context", "linker_composition", "tier", "split", "effector")
 
-# The corpus names each construct in `editor` and names its deaminase separately
-# in `effector`. Where the deaminase is matched, a construct name that differs is
-# the variable under test and not a further covariate, so it is reported under a
-# name that says what it is.
+# The corpus names each construct in `editor` and names its deaminase
+# separately in `effector`. Where the deaminase is matched, a construct name
+# that differs is the variable under test rather than a further covariate,
+# and is reported under a name that says so.
 LABELS = {
     "editor": "construct name",
     "effector": "deaminase",
@@ -42,6 +35,12 @@ LABELS = {
     "tier": "evidence tier",
     "split": "corpus split",
 }
+
+# A domain inlaid into the editor is named separately from the same domain
+# fused to a terminus, since the two are measured from different junctions.
+# A pair differing only in that carries one deaminase between them, so the
+# difference is not the deaminase.
+INSERTION_GEOMETRY = "insertion geometry (return linker)"
 
 
 def observed_mode(entry) -> int | None:
@@ -56,15 +55,38 @@ def key_for(entry, fields: tuple[str, ...] = MATCH_ON) -> tuple:
     return tuple(getattr(entry, name) for name in fields)
 
 
-def differing(first, second, fields: tuple[str, ...]) -> list[str]:
-    return [
-        LABELS.get(name, name)
-        for name in REPORTED
-        if name not in fields and getattr(first, name) != getattr(second, name)
-    ]
+def effector_difference(first, second, effectors) -> str:
+    """Name what a pair differing in `effector` differs in.
+
+    An inlaid domain declares the far junction its return linker leaves from and
+    a terminal fusion does not, so a pair in which exactly one declares it, and
+    which agrees on the folded body and the motif, is one domain described from
+    two junctions rather than two deaminases.
+    """
+    one = effectors.get(first.effector)
+    other = effectors.get(second.effector)
+    if one is None or other is None:
+        return LABELS["effector"]
+    inlaid = [spec for spec in (one, other) if spec.exit_offset is not None]
+    same_domain = one.motif == other.motif and one.body_radius == other.body_radius
+    if len(inlaid) == 1 and same_domain:
+        return INSERTION_GEOMETRY
+    return LABELS["effector"]
 
 
-def form_pairs(usable, scored, fields: tuple[str, ...]):
+def differing(first, second, fields: tuple[str, ...], effectors) -> list[str]:
+    labels = []
+    for name in REPORTED:
+        if name in fields or getattr(first, name) == getattr(second, name):
+            continue
+        if name == "effector":
+            labels.append(effector_difference(first, second, effectors))
+        else:
+            labels.append(LABELS.get(name, name))
+    return labels
+
+
+def form_pairs(usable, scored, fields: tuple[str, ...], effectors):
     """Site and length contrasts within groups matched on the given fields."""
     groups: dict[tuple, list] = {}
     for entry in usable:
@@ -91,7 +113,7 @@ def form_pairs(usable, scored, fields: tuple[str, ...]):
                 "observed_shift": observed_mode(second) - observed_mode(first),
                 "predicted_shift": int(scored[second.entry_id]["loose_mode"])
                 - int(scored[first.entry_id]["loose_mode"]),
-                "still_differing": differing(first, second, fields),
+                "still_differing": differing(first, second, fields, effectors),
             }
             if same_linker:
                 record["from_site"] = first.anchor_site
@@ -145,6 +167,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     corpus = read_corpus(args.corpus)
+    assigned = load_assigned_inputs(args.assigned)
     if not args.leave_one_out.exists():
         print(f"{args.leave_one_out} not found; run the leave-one-out scoring first")
         return 1
@@ -164,8 +187,9 @@ def main(argv: list[str] | None = None) -> int:
     print(f"matched on: {', '.join(MATCH_ON)}")
     print()
 
-    site_pairs, length_pairs = form_pairs(usable, scored, MATCH_ON)
-    relaxed_site, relaxed_length = form_pairs(usable, scored, RELAXED_ON)
+    effectors = assigned.effectors
+    site_pairs, length_pairs = form_pairs(usable, scored, MATCH_ON, effectors)
+    relaxed_site, relaxed_length = form_pairs(usable, scored, RELAXED_ON, effectors)
 
     print(f"attachment-site contrasts at a fixed linker: {len(site_pairs)}")
     for pair in site_pairs:
@@ -202,11 +226,10 @@ def main(argv: list[str] | None = None) -> int:
     if relaxed_length:
         relaxed_summaries.append(summarise("contour length", relaxed_length))
 
-    # Measurements run out before the design space does. Where a study varies
-    # contour length at one site but reports a window for only some of its
-    # constructs, the prediction is still available for all of them, and the
-    # length claim is about the prediction. These series are reported on the
-    # predicted mode alone, with the measured one shown where it exists.
+    # Where a study varies contour length at one site but reports a window for
+    # only some of its constructs, the prediction is still available for all of
+    # them. These series are reported on the predicted mode alone, with the
+    # measured one shown where it exists.
     print()
     print("contour-length series within one study and attachment site, on the "
           "prediction alone")
@@ -218,11 +241,9 @@ def main(argv: list[str] | None = None) -> int:
             [],
         ).append(entry)
 
-    # A study that varies contour length may report a window for only some of
-    # its constructs. The prediction exists for all of them, so entries absent
-    # from the leave-one-out run are predicted here with every coordinate kept,
-    # which is recorded alongside.
-    assigned = load_assigned_inputs(args.assigned)
+    # The prediction exists for every construct, so entries absent from the
+    # leave-one-out run are predicted here with every coordinate kept, which is
+    # recorded alongside.
     parameters = load_parameters(args.params)
     sampler = TetherSampler(
         compositions=assigned.compositions,

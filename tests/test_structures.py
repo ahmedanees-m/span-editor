@@ -1,11 +1,8 @@
 """Checks that need a downloaded structure.
 
-The capture volume is not tuned against the effector pose resolved in 6VPC.
-Tuning it that way would be circular: an ABE8e-class editor is the case the
-model expects to sit outside the freely sampled ensemble, so calibrating the
-null to contain it would calibrate on the one architecture declared not to be
-null. The pose is used as a necessary condition instead. It must not be
-sterically forbidden under the same coarse map the model itself uses.
+The capture volume is not tuned against the effector pose resolved in 6VPC. The
+pose is used as a necessary condition instead: it must not be sterically
+forbidden under the same coarse map the model itself uses.
 
 These skip when the structures have not been fetched.
 """
@@ -64,8 +61,8 @@ def test_every_configured_structure_has_a_geometry_block():
 
 def test_spcas9_uses_a_structure_without_a_bound_deaminase():
     # 6VPC resolves the PAM-distal nucleotides only because the deaminase is
-    # bound to them. Pinning the substrate ensemble there would place the strand
-    # where the effector put it and then ask whether the effector can reach it.
+    # bound to them, so pinning the substrate ensemble there would place the
+    # strand where the effector put it.
     document = settings()
     assert document["structures"]["spcas9"] != document["falsification_check"]["accession"]
     assert not document["structure_geometry"]["6VPC"]["strand_residue_to_index"]

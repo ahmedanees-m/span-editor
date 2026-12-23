@@ -1,18 +1,9 @@
 """The accessible band across the assigned persistence range of every linker class.
 
-The accessibility result is an enumeration over attachment sites, composition
-classes and contour lengths, run at one persistence value per class. Two of those
-classes carry wide bands: polyproline spans 20 to 130 angstrom by method and the
-helical class 150 to 250. The band for the flexible classes has been walked on
-the corpus entries, but not through the enumeration, which is where the claim
-about unreachable positions is made.
-
-This walks it. Each class is set to the low and high end of its own reported range
-in turn and its candidates are re-enumerated, while the other classes stay at their
-assigned values and are read from the enumeration already recorded in
-results/inversion.json. Every combination of class, persistence and attachment site
-is an independent task, so the whole sweep runs in one pool rather than one
-enumeration at a time.
+Each class is set to the low and high end of its reported range in turn and its
+candidates re-enumerated, with the other classes held at their assigned values
+and read from results/inversion.json. Class, persistence and attachment site
+combinations run as independent tasks in one pool.
 """
 
 from __future__ import annotations

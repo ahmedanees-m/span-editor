@@ -1,10 +1,9 @@
 """Synthetic geometries for the implementation control.
 
-The recovery test needs architectures whose true parameters are known. These
-helpers build a stand-in editor: a ball of coarse spheres for the protein, an
-anchor frame on its surface, and a displaced strand laid on an arc in front of
-it with its two ends ordered. The geometry is not a model of any real editor and
-is not used for anything that carries a claim.
+Builds a stand-in editor whose true parameters are known: coarse spheres for the
+protein, an anchor frame on its surface, and a displaced strand laid on an arc
+with both ends ordered. Not a model of any real editor, and not used for
+anything that carries a claim.
 """
 
 from __future__ import annotations

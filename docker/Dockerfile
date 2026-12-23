@@ -11,6 +11,5 @@ RUN pip install --no-cache-dir -r /tmp/requirements.txt && rm /tmp/requirements.
 
 WORKDIR /work
 
-# The repository is mounted at /work rather than copied in, so that a code
-# change does not rebuild the image. The image carries the environment only.
+# The image carries the environment only; the repository is mounted at /work.
 CMD ["python", "-c", "import numpy, scipy, biotite, yaml; print('span environment ready')"]

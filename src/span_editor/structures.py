@@ -2,11 +2,9 @@
 
 Three things are read from each structure: the frame of the fusion attachment
 residue, a coarse-grained occupancy map of the protein, and the coordinates of
-the non-target strand nucleotides that are ordered enough to pin the substrate
-ensemble. Which residue is the anchor, and which nucleotides count as ordered,
-are assigned inputs rather than anything the file can decide, so they are read
-from configs/assigned_inputs.yaml and a missing assignment is an error rather
-than a default.
+the non-target strand nucleotides ordered enough to pin the substrate ensemble.
+The anchor residue and the ordered nucleotides are assigned inputs, read from
+configs/assigned_inputs.yaml, and a missing assignment is an error.
 """
 
 from __future__ import annotations
@@ -231,28 +229,20 @@ def coarse_occupancy(
 ) -> OccupancyMap:
     """Spheres over the chains that obstruct the tether.
 
-    At residue resolution there is one sphere per residue, which is enough to
-    say what a domain cannot pass through and not enough to say what shape the
-    channel between two domains has. A strand sampled against it stays against
-    the surface but slides freely along it, because a union of residue-sized
-    spheres has no grooves.
+    At residue resolution there is one sphere per residue. At atom resolution
+    every atom carries its van der Waals radius, which is some eight times as
+    many spheres and resolves the channel between domains.
 
-    At atom resolution every atom carries its van der Waals radius. That is
-    eight or so times as many spheres and it resolves the channel, which is what
-    a displaced strand actually runs in.
-    
     Amino acids are placed on CB where it exists and CA otherwise. Nucleotides
-    are placed on C1', with their own radius: the guide and the target strand
-    are as much of an obstacle to a tethered domain as the protein is, and
-    leaving them out would let sampled conformations pass through the duplex.
+    are placed on C1' with their own radius, so that sampled conformations
+    cannot pass through the duplex.
 
-    The chain carrying the displaced strand is not passed in, since that is the
-    substrate the effector is meant to reach rather than something in its way.
+    The chain carrying the displaced strand is not passed in, being the
+    substrate the effector is meant to reach.
 
-    removed names residue ranges to leave out, by chain. Deleting a domain is
-    how an architecture that replaces one is modelled: the volume it occupied
-    becomes available and nothing else changes, so any predicted change in the
-    window comes from steric relief alone.
+    removed names residue ranges to leave out, by chain, which is how an
+    architecture that replaces a domain is modelled: the volume it occupied
+    becomes available and nothing else changes.
     """
     selection = structure
     if chains:
@@ -338,10 +328,10 @@ def duplex_partner_offset(
 ) -> tuple[float, np.ndarray, float] | None:
     """Separation and direction from a sugar to its base-paired partner.
 
-    Measured over the duplex pairs a structure does resolve, so that a partner
-    which is not resolved can be placed from the geometry of ones that are. The
-    separation comes out tight; the direction is returned with its mean
-    resultant length so a caller can see how well it is determined.
+    Measured over the duplex pairs a structure does resolve, so that an
+    unresolved partner can be placed from the geometry of ones that are. The
+    direction is returned with its mean resultant length, so a caller can see
+    how well it is determined.
     """
     target = structure[
         (structure.chain_id == target_chain) & (structure.atom_name == atom_name)
@@ -390,13 +380,11 @@ def read_closure_anchor(
     Beyond the protospacer the displaced strand re-anneals with the target
     strand, so its PAM-distal end is not free. No structure resolves that
     nucleotide, but the target strand it pairs with is resolved, and the
-    position of that partner bounds the bubble. Leaving the end unconstrained
-    instead lets it wander about forty angstrom, which no genomic R-loop allows.
+    position of that partner bounds the bubble.
 
     The anchor sits one base-pair separation from the partner's sugar, in the
-    direction that the resolved duplex pairs of the same structure put a partner.
-    Both are measured there rather than assumed. Putting the anchor on the
-    partner's own sugar instead would place it short by that separation.
+    direction the resolved duplex pairs of the same structure put a partner.
+    Both are measured from the structure.
     """
     if not (geometry.closure_chain and geometry.closure_residue and geometry.closure_index):
         return None
@@ -521,10 +509,9 @@ def read_strand_anchors(
     """Nucleotides of the displaced strand that may anchor the ensemble.
 
     holds decides which of the resolved nucleotides are held in place. Without
-    it every resolved nucleotide anchors, which is the wrong rule: it pins the
-    inside of the R-loop bubble wherever a deposition happened to order it, and
-    how much of the bubble that is differs from one structure to the next, so
-    the ensemble does different amounts of work for different orthologs.
+    it every resolved nucleotide anchors, which pins the inside of the R-loop
+    bubble wherever a deposition happened to order it, and how much of the
+    bubble that is differs between structures.
     """
     selection = structure[(structure.chain_id == chain) & (structure.atom_name == atom_name)]
     if selection.array_length() == 0:

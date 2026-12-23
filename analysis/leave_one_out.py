@@ -98,8 +98,8 @@ def main(argv: list[str] | None = None) -> int:
         )
 
     if rows:
-        # A mode that moved because the held profile had no window in the first
-        # place is not evidence that the held profile was reading the answer.
+        # A mode that moved because the held profile had no window is not evidence
+        # about what the held profile contributed.
         moved = [
             row
             for row in rows

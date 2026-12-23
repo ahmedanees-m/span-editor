@@ -75,11 +75,9 @@ def score_entry(entry, assigned, sampler, parameters, structures, threshold, rad
     ).normalised()
 
     # Restricting to the sampled positions removes the advantage a resolved
-    # nucleotide gets from carrying no conformational freedom. It only works
-    # while enough of the strand is sampled to hold a window. Where a deposition
-    # resolves nearly all of it, as 6I1K does, there is no unbiased subset to
-    # fall back on and the comparison has to be made on all positions with the
-    # bias left in and said out loud.
+    # nucleotide gets from carrying no conformational freedom. Where a deposition
+    # resolves nearly all of the strand, as 6I1K does, no unbiased subset remains
+    # and the comparison is made on all positions, with the bias recorded.
     if entry.observed_window:
         wanted = range(entry.observed_window[0], entry.observed_window[1] + 1)
         covered = sum(1 for index in wanted if index not in set(held)) / len(list(wanted))

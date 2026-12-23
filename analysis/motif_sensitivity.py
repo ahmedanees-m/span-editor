@@ -1,18 +1,11 @@
 """What the intrinsic motif term does to the predicted window position.
 
-The model multiplies the geometric capture probability by a per-position weight
-for the base immediately 5' of the edited position. The weight is applied only
-where a defined target sequence is modelled; a corpus entry that aggregates over
-thousands of targets carries no sequence and the term is flat. This script states
-which entries that leaves, and then bounds how far the term could move a
-predicted mode if it were applied.
-
-Two bounds are given. The sampled bound applies the term against random
-protospacers at uniform base frequency and reports how often the mode moves. The
-adversarial bound is exact: because the preceding base at each position can be
-chosen independently, the term can relocate the mode to any position whose
-capture probability exceeds the peak times the ratio of the smallest to the
-largest weight, and to no other. Nothing about the sequence can move it further.
+The per-position weight on the base immediately 5' of the edited position
+applies only where a defined target sequence is modelled, so it is flat for
+entries that aggregate over many targets. Reports which entries that leaves and
+bounds the movement the term could produce: a sampled bound over random
+protospacers at uniform base frequency, and an exact bound from the ratio of the
+smallest to the largest weight.
 """
 
 from __future__ import annotations
@@ -88,7 +81,7 @@ def main(argv: list[str] | None = None) -> int:
     print()
 
     # The corpus schema carries no target sequence, so the term is flat for
-    # every entry in every reported result. This is the first thing to state.
+    # every entry in every reported result.
     carries_sequence = [
         entry.entry_id for entry in corpus if getattr(entry, "sequence", "")
     ]

@@ -1,5 +1,5 @@
-# Present only so that load_parameters finds fitted.yaml beside it. The search
-# bounds and conventions live in configs/params.yaml and are not repeated.
+# Companion to fitted.yaml in this directory, which load_parameters reads
+# beside it. Search bounds and conventions are in configs/params.yaml.
 fitted:
   capture_radius: 8.0
   ssdna_persistence: 15.0

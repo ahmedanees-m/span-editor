@@ -126,19 +126,16 @@ def main(argv: list[str] | None = None) -> int:
     unreachable_flexible = [index for index in indices if index not in flexible_modes]
     unreachable_any = [index for index in indices if index not in reached]
 
-    # Recovery. Every corpus entry that names a contour length and a window is
+    # Recovery: every corpus entry that names a contour length and a window is
     # asked for its own length back, given only the window and its own
     # attachment site.
     #
-    # The answer is a set, not a number. Window mode moves slowly with contour
-    # length at most attachment sites, so many lengths are consistent with the
-    # same target and the inverse problem is not identified by position alone.
-    # Reporting a single proposal would hide that behind whichever tie-break was
-    # chosen, so both are reported: whether the reported length is among the
-    # lengths consistent with the target, and how many lengths that leaves.
-    #
-    # The comparison is against always proposing the commonest reported length,
-    # which is strong here because reported linkers cluster.
+    # Window mode moves slowly with contour length at most attachment sites, so
+    # many lengths are consistent with the same target and the inverse problem
+    # is not identified by position alone. Two quantities are reported: whether
+    # the reported length is among the consistent lengths, and how many lengths
+    # that leaves. The comparison is against always proposing the commonest
+    # reported length.
     lengths_in_corpus = Counter(entry.linker_residues for entry in corpus)
     modal_length = lengths_in_corpus.most_common(1)[0][0]
 

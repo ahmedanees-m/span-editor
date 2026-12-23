@@ -77,10 +77,9 @@ def score(model, parameters, baselines, contexts):
             guess = baseline.predict(context)
             row[f"hit_{baseline.name}"] = float(mode_hit(guess, observed, TOLERANCE))
             row[f"offset_{baseline.name}"] = mode_offset(guess, observed)
-            # A baseline that ties most of its positions at the peak has not put
-            # a window anywhere, and its mode is the midpoint of the tie. Scoring
-            # that as a wrong window would flatter the model, so it is counted
-            # separately and reported.
+            # A baseline that ties most of its positions at the peak has not placed a
+            # window, and its mode is the midpoint of the tie. These are counted
+            # separately rather than scored as a wrong window.
             row[f"degenerate_{baseline.name}"] = float(guess.degenerate)
         row["degenerate_span"] = float(predicted.degenerate)
         rows.append(row)

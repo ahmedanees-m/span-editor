@@ -84,11 +84,10 @@ def main(argv: list[str] | None = None) -> int:
         paired = [row["residue"] for row in rows if row["paired"]]
         free = [row["residue"] for row in rows if not row["paired"]]
 
-        # An R-loop has one bubble, so the unpaired nucleotides are contiguous
-        # and the two borderline residues that dip under the threshold inside
-        # the run are read as stacking against the duplex rather than as a pair
-        # of their own. The bubble is the run from the first unpaired residue to
-        # the last, and anything outside it may be pinned.
+        # An R-loop has one bubble, so the unpaired nucleotides are contiguous and
+        # the two borderline residues that dip under the threshold inside the run
+        # are read as stacking against the duplex. The bubble is the run from the
+        # first unpaired residue to the last, and anything outside it may be pinned.
         protospacer = set(range(geometry.protospacer_residues[0], geometry.protospacer_residues[1] + 1)) if getattr(geometry, "protospacer_residues", None) else set()
         inside = [r for r in free if not protospacer or r in protospacer]
         bubble = [min(inside), max(inside)] if inside else None

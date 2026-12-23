@@ -1,10 +1,6 @@
 """Predicted window position under alternative treatments of the R-loop substrate.
 
-The displaced strand is a worm-like chain pinned at base-paired nucleotides and
-excluded from the protein. It carries no sequence-dependent stacking, no
-attraction to the protein it runs along and no breathing at the pins. This script
-asks what the predictions would look like if those assumptions were relaxed, one
-at a time, over ranges the literature supports:
+Each assumption is relaxed in turn over a range the literature supports:
 
   strand persistence   the identifiability range of the fitted value
   nucleotide rise      contour per nucleotide of single-stranded DNA
@@ -12,17 +8,11 @@ at a time, over ranges the literature supports:
   surface distance     how far the strand may stray from the nearest sphere
   anchor jitter        breathing at the pinned nucleotides
 
-Predictions are compared at the same fitted parameters, with only the assumption
+Predictions are compared at the same fitted parameters with only the assumption
 under test changed, and are read out as the predicted mode per entry and the
-resulting hit rate. The structure and the linker ensemble do not depend on any of
-these settings, so each entry is built once and every setting reuses it; only the
-substrate ensemble is resampled.
-
-The sweep runs on the held-out architecture entries, which are the entries every
-claim in the paper rests on, rather than on the whole corpus. The profile source
-supplies 26 of the 41 scored entries from one library and one assay, so
-resampling the substrate for all of them costs twenty-six times over what one
-entry of that set reports. Pass --include-profile to sweep them as well.
+resulting hit rate. Each entry is built once and every setting reuses it; only
+the substrate ensemble is resampled. Runs on the held-out architecture entries;
+pass --include-profile to sweep the profile source as well.
 """
 
 from __future__ import annotations

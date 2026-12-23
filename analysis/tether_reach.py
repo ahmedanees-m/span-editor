@@ -1,7 +1,6 @@
 """Distance from the fusion junction that a tether can place the active site.
 
-Reports the weighted distribution of active-site positions for each entry, which
-is what decides whether a reported window is within reach of its anchor at all.
+Reports the weighted distribution of active-site positions for each entry.
 """
 
 from __future__ import annotations

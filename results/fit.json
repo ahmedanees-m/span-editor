@@ -13,11 +13,11 @@
   ],
   "scale": "least_squares",
   "fit_record": {
-    "recorded_at": "2026-12-18T12:50:22+00:00",
+    "recorded_at": "2026-12-23T19:40:26+00:00",
     "files": {
-      "configs/params.yaml": "ebde9bdddaed61d91e3a467b308c4b49d97739605d326766c5322d126bcb40f3",
-      "configs/assigned_inputs.yaml": "22aea5a8fad1a3634652108ed4d59511c5a53f5d58e256f6435c94f2d0e625f0",
-      "configs/fitted.yaml": "a24d2f40c8589b4750168182178c993e09cbfd423d9b5f4417cc99b8566b6ea9"
+      "configs/params.yaml": "0b2ec6e5e6b210a25c94e5224c374d2d3aeddfe60916acc93b00b05c0dee4f42",
+      "configs/assigned_inputs.yaml": "6a0a81644135a75e1a691dde0375428e6b50bffd32b8aacfa43e831ea40b3d3e",
+      "configs/fitted.yaml": "201218239d926662f76d30e1925c1ab01a581f92b86412dfc2f3398592b087b6"
     }
   }
 }

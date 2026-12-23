@@ -3,11 +3,8 @@
 The forward model convolves the tether field against the substrate ensemble
 under a capture criterion, multiplies by the fixed intrinsic motif preference of
 the effector, and passes the result through a single global saturating link.
-
-Only three quantities are fitted: the capture radius, the flexibility of the
-displaced strand, and the steepness of the link. The link is global by
-construction, since most held-out datasets contain no architecture from which a
-per-dataset activity scale could be estimated.
+Three quantities are fitted: the capture radius, the flexibility of the
+displaced strand, and the steepness of the link.
 """
 
 from __future__ import annotations
@@ -258,16 +255,12 @@ def saturation_index(link_alpha: float, peak_occupancy: float) -> float:
     Capture probability is a small number whose size depends on how densely the
     tether and the substrate were sampled, so the raw steepness is not
     comparable between runs. Multiplying it by the largest capture probability
-    in the training subset gives the argument of the exponential at the peak,
-    which is the quantity that decides whether the link is doing anything: well
-    below one the link is close to linear and a normalised profile carries
-    almost no information about it.
+    in the training subset gives the argument of the exponential at the peak.
+    Well below one, the link is close to linear.
 
-    The peak is always taken at a fixed reference capture radius, recorded as
-    link.reference_radius in configs/params.yaml, and never at whichever radius
-    the search happens to be visiting. An adaptive reference would make the
-    index depend on the grid rather than on the model, so the same fit would
-    report different indices under different searches.
+    The peak is taken at a fixed reference capture radius, recorded as
+    link.reference_radius in configs/params.yaml, rather than at whichever radius
+    the search is visiting.
     """
     return float(link_alpha) * float(peak_occupancy)
 

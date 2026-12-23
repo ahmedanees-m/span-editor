@@ -1,10 +1,9 @@
 """Reconcile the study counts against the source register.
 
-Four counts are easy to confuse: the publications screened, the source entries
-they are held as, the entries examining tether or scaffold architecture, and the
-studies that contribute entries to the corpus. All four are derived here from the
-register and the corpus, with every exclusion listed beside its reason, and the
-table the Supporting Information prints is written from the same pass.
+Derives the publications screened, the source entries they are held as, the
+entries examining tether or scaffold architecture, and the studies contributing
+corpus entries, with every exclusion listed beside its reason. The table the
+Supporting Information prints is written from the same pass.
 """
 
 from __future__ import annotations
@@ -88,10 +87,10 @@ def main(argv: list[str] | None = None) -> int:
         f"({', '.join(profile_contributors)})"
     )
     print(
-        "The seven contributing studies are these. The sixteen are the source "
-        "entries examining tether or scaffold architecture, of which six met the "
-        "criteria. The register itself holds "
-        f"{rows} rows covering {publications} publications."
+        f"The {len(contributing)} contributing studies are these. The "
+        f"{len(architecture)} are the source entries examining tether or scaffold "
+        f"architecture, of which {len(included)} met the criteria. The register "
+        f"itself holds {rows} rows covering {publications} publications."
     )
 
     table = [

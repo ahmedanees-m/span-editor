@@ -1,9 +1,8 @@
 """Reading the corpus, the configuration files and the fit record.
 
-Two tables carry the data. sources.tsv is the register of studies counted
-in step 0; architectures.tsv is the corpus itself, one row per architecture and
-readout. Observed profiles are stored inline as index:value pairs so that a row
-stays legible in a diff.
+sources.tsv is the register of studies; architectures.tsv is the corpus itself,
+one row per architecture and readout. Observed profiles are stored inline as
+index:value pairs.
 """
 
 from __future__ import annotations
@@ -48,7 +47,7 @@ SPLITS = {"fit", "held_out"}
 
 @dataclass(frozen=True)
 class SourceRecord:
-    """One study in the step 0 register."""
+    """One study in the source register."""
 
     key: str
     citation: str
@@ -122,15 +121,14 @@ class CorpusEntry:
         """Whether the entry may contribute to fitting.
 
         Only sequencing readouts in the fit split qualify. Functional selections
-        and plant systems are evaluated but never fitted, and never contribute
-        to a width claim.
+        and plant systems are evaluated but never fitted.
         """
         return self.split == "fit" and self.readout_class == "amplicon_sequencing"
 
 
 @dataclass
 class AssignedInputs:
-    """The choices of section 7 that are set by judgment rather than fitted."""
+    """Inputs that are assigned rather than fitted."""
 
     compositions: dict[str, CompositionClass]
     effectors: dict[str, EffectorSpec]
@@ -170,9 +168,8 @@ def parse_window(text: str) -> tuple[int, int] | None:
     """Parse a reported editing window written as first-last.
 
     Some sources give a per-position profile and some give only the span of
-    positions they call the window. The second is worth carrying: it is enough
-    to test whether a predicted window sits where the reported one does, which
-    is the whole of what an architecture with no released table can settle.
+    positions they call the window. A span is enough to test whether a predicted
+    window sits where the reported one does.
     """
     if not text or text.strip() in {"", "-", "pending"}:
         return None

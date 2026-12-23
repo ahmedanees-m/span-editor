@@ -19,21 +19,22 @@
     "koblan2018": "no_tether_variation",
     "tan2020": "effector_geometry_missing",
     "nme2inlay2023": "insertion_residues_unavailable",
-    "li2018": "not_open_access",
+    "li2018": "no_tether_variation",
     "plantcomm2023": "linker_lengths_unavailable",
     "abenw1_2026": "outside_the_model",
-    "shi2026": "not_open_access",
-    "kuang2021": "not_open_access",
+    "shi2026": "linker_composition_unavailable",
+    "kuang2021": "no_primary_data",
     "zhao2022": "outside_the_model",
     "iscb_family": "no_structure"
   },
   "exclusion_reasons": {
     "effector_geometry_missing": 1,
     "insertion_residues_unavailable": 1,
+    "linker_composition_unavailable": 1,
     "linker_lengths_unavailable": 1,
+    "no_primary_data": 1,
     "no_structure": 1,
-    "no_tether_variation": 1,
-    "not_open_access": 3,
+    "no_tether_variation": 2,
     "outside_the_model": 2
   },
   "contributing_studies": {
@@ -59,7 +60,7 @@
       "readout_class": "amplicon_sequencing",
       "status": "outside_the_model",
       "entries_contributed": 0,
-      "notes": "TadA-NW1 carries a naturally occurring oligonucleotide binding module in its own deaminase active centre, so the window narrows from the ten nucleotides of TadA-8e-derived ABEs to four through the deaminase binding the substrate rather than through the tether. Outside what a tether model represents"
+      "notes": "TadA-NW1 carries a naturally occurring oligonucleotide binding module in its own deaminase active center, so the window narrows from the ten nucleotides of TadA-8e-derived ABEs to four through the deaminase binding the substrate rather than through the tether"
     },
     {
       "key": "bepigs2019",
@@ -81,7 +82,7 @@
       "readout_class": "amplicon_sequencing",
       "status": "confirmed",
       "entries_contributed": 3,
-      "notes": "Windows in Cas12a numbering: hA3A 6 to 15, hA3A-Y130F 6 to 12, TadA8e 8 to 12. The paper states neither the linker nor the terminus. Both were taken from the deposited sequence of the authors' plasmid, Addgene 193640: human APOBEC3A at 409 to 1005 with phenylalanine at residue 130, then SGSETPGTSESATPES, then LbCas12a. An amino-terminal deaminase on a 16-residue XTEN"
+      "notes": "Windows in Cas12a numbering: hA3A 6 to 15, hA3A-Y130F 6 to 12, TadA8e 8 to 12. Linker and terminus from the authors' deposited plasmid sequence, Addgene 193640: human APOBEC3A at 409 to 1005 with phenylalanine at residue 130, then SGSETPGTSESATPES, then LbCas12a. An amino-terminal deaminase on a 16-residue XTEN"
     },
     {
       "key": "hnhx2021",
@@ -99,7 +100,7 @@
       "citation": "Huang TP, Zhao KT, Miller SM, Gaudelli NM, Oakes BL, Fellmann C, Savage DF, Liu DR. Circularly permuted and PAM-modified Cas9 variants broaden the targeting scope of base editors. Nat Biotechnol 2019;37:626-631",
       "doi": "10.1038/s41587-019-0134-y",
       "role": "architecture",
-      "tether_variation": "anchor_reorganisation",
+      "tether_variation": "anchor_reorganization",
       "readout_class": "amplicon_sequencing",
       "status": "confirmed",
       "entries_contributed": 5,
@@ -114,7 +115,7 @@
       "readout_class": "amplicon_sequencing",
       "status": "no_structure",
       "entries_contributed": 0,
-      "notes": "Two studies held as one register row: miBE and enIscB from the first, IminiBE and SIminiBE from the second. Minimal tether variation, and no R-loop structure is assigned for IscB, so nothing can be placed in a frame"
+      "notes": "Two studies held as one register row: miBE and enIscB from the first, IminiBE and SIminiBE from the second. Minimal tether variation, and no R-loop structure is assigned for IscB"
     },
     {
       "key": "koblan2018",
@@ -125,7 +126,7 @@
       "readout_class": "amplicon_sequencing",
       "status": "no_tether_variation",
       "entries_contributed": 0,
-      "notes": "The improvements are nuclear localisation and codon usage; the linkers are unchanged and the editing window is reported unchanged. A specificity control rather than an architecture source"
+      "notes": "The improvements are nuclear localization and codon usage; the linkers are unchanged and the editing window is reported unchanged"
     },
     {
       "key": "komor2016",
@@ -136,7 +137,7 @@
       "readout_class": "in_vitro_deamination",
       "status": "confirmed",
       "entries_contributed": 3,
-      "notes": "Purified rAPOBEC1-dCas9 on double-stranded DNA with linkers stated as GGS, (GGS)3, a 16-residue XTEN and (GGS)7, being 3, 9, 16 and 21 residues. Window width read from the gel panels and quoted in the text. The only source that states linker length in residues, and the width claims rest on it"
+      "notes": "Purified rAPOBEC1-dCas9 on double-stranded DNA with linkers stated as GGS, (GGS)3, a 16-residue XTEN and (GGS)7, being 3, 9, 16 and 21 residues. Window width is read from the gel panels and quoted in the text"
     },
     {
       "key": "kuang2021",
@@ -144,21 +145,21 @@
       "doi": "10.1016/j.ymeth.2021.03.015",
       "role": "architecture",
       "tether_variation": "linker_length",
-      "readout_class": "amplicon_sequencing",
-      "status": "not_open_access",
+      "readout_class": "not_applicable",
+      "status": "no_primary_data",
       "entries_contributed": 0,
-      "notes": "Cited as prior linker work by Shi and colleagues. A review that surveys linker length among other optimisations rather than reporting an architecture series of its own, and the full text is not open access"
+      "notes": "A review of base-editing strategies that surveys linker length among other optimizations. It reports no architecture series of its own"
     },
     {
       "key": "li2018",
       "citation": "Li X, Wang Y, Liu Y, Yang B, Wang X, Wei J, Lu Z, Zhang Y, Wu J, Huang X, Yang L, Chen J. Base editing with a Cpf1-cytidine deaminase fusion. Nat Biotechnol 2018;36:324-327",
       "doi": "10.1038/nbt.4102",
       "role": "architecture",
-      "tether_variation": "cas12a_architecture",
+      "tether_variation": "none",
       "readout_class": "amplicon_sequencing",
-      "status": "not_open_access",
+      "status": "no_tether_variation",
       "entries_contributed": 0,
-      "notes": "Not in the open-access set. Its construct map, Addgene 107685, is the arrangement the later Cas12a base editors inherit, and the same arrangement appears in the plasmid Chen and colleagues deposited"
+      "notes": "rAPOBEC1 joined to dLbCas12a through a 16-residue XTEN, editing positions 8 to 13 counting the base next to the PAM as position 1. dAsCas12a gave no detectable editing, and the linker is not varied. Construct map Addgene 107685, the arrangement the later Cas12a base editors inherit"
     },
     {
       "key": "nme2inlay2023",
@@ -169,7 +170,7 @@
       "readout_class": "amplicon_sequencing",
       "status": "insertion_residues_unavailable",
       "entries_contributed": 0,
-      "notes": "Eight insertion sites with TadA8e between two 20-residue linkers; i1 edits PAM-distally and i7 and i8 PAM-proximally. The residue numbers appear only in a figure panel, and the structure used is Nme1Cas9 rather than Nme2Cas9, so no entry can be built"
+      "notes": "Eight insertion sites with TadA8e between two 20-residue linkers; i1 edits PAM-distally and i7 and i8 PAM-proximally. The residue numbers appear only in a figure panel, and the available structure is Nme1Cas9 rather than Nme2Cas9"
     },
     {
       "key": "plantcomm2023",
@@ -180,7 +181,7 @@
       "readout_class": "plant_system",
       "status": "linker_lengths_unavailable",
       "entries_contributed": 0,
-      "notes": "dLbCas12a-D156R ABE edits A8 to A11 and the CBE prefers C10, but the seven connector sequences appear only in a figure panel, so no entry can record a contour length"
+      "notes": "dLbCas12a-D156R ABE edits A8 to A11 and the CBE prefers C10. The seven connector sequences appear only in a figure panel"
     },
     {
       "key": "shi2026",
@@ -189,9 +190,9 @@
       "role": "architecture",
       "tether_variation": "linker_length",
       "readout_class": "amplicon_sequencing",
-      "status": "not_open_access",
+      "status": "linker_composition_unavailable",
       "entries_contributed": 0,
-      "notes": "Not in the open-access set at PubMed Central"
+      "notes": "Seven linker lengths between miniSdd7 and nSpCas9, 5 to 96 residues, read out on a 402-site TRAP-seq library. Three windows are quoted in the text: 7 residues gives C2 to C5, 32 gives C2 to C9 and 96 gives C2 to C12. APOBEC3G narrows from C4 to C9 at 32 residues to C4 to C7 at 7, and APOBEC3Bctd from C3 to C13 to C2 to C8, each at its own efficiency threshold. The linker sequences are given in Supplementary Data rather than in the paper, and no structure is assigned for miniSdd7"
     },
     {
       "key": "tan2019",
@@ -213,7 +214,7 @@
       "readout_class": "functional_selection",
       "status": "effector_geometry_missing",
       "entries_contributed": 0,
-      "notes": "Varies the carboxy-terminal tail of CDA1 by 13 to 20 residues, which is tether length expressed through the effector rather than through the linker. No structure is assigned for CDA1, so no offsets or body radius can be measured and no entry can be built"
+      "notes": "Varies the carboxy-terminal tail of CDA1 by 13 to 20 residues, which is tether length expressed through the effector rather than through the linker. No structure is assigned for CDA1"
     },
     {
       "key": "zhao2022",
@@ -224,7 +225,7 @@
       "readout_class": "amplicon_sequencing",
       "status": "outside_the_model",
       "entries_contributed": 0,
-      "notes": "Cited as prior linker work by Shi and colleagues. The tether variation is a deletion: ABE8.17 uses a 32-residue (SGGS)2-XTEN-(SGGS)2 linker and ABE8.17-NL removes it entirely, narrowing the reported window to 2 to 4 nucleotides. A zero-residue linker gives the model no chain to grow, so the pair cannot be scored as a length contrast, and the 32-residue parent repeats an amino-terminal XTEN-32 architecture already in the corpus"
+      "notes": "The tether variation is a deletion: ABE8.17 uses a 32-residue (SGGS)2-XTEN-(SGGS)2 linker and ABE8.17-NL removes it entirely, leaving no chain to sample. The reported window narrows to 2 to 4 nucleotides. The 32-residue parent repeats an amino-terminal XTEN-32 architecture already in the corpus"
     },
     {
       "key": "evers2006",
@@ -235,7 +236,7 @@
       "readout_class": "fret",
       "status": "confirmed",
       "entries_contributed": 0,
-      "notes": "Worm-like-chain fit to FRET between fluorescent domains joined by GlyGlySer repeats gives a persistence length of 4.5 angstrom. The primary source for the gs composition class"
+      "notes": "Worm-like-chain fit to FRET between fluorescent domains joined by GlyGlySer repeats gives a persistence length of 4.5 \u00c5. Supplies the persistence length of the gs composition class"
     },
     {
       "key": "feola2024",
@@ -246,7 +247,7 @@
       "readout_class": "amplicon_sequencing",
       "status": "confirmed",
       "entries_contributed": 0,
-      "notes": "Three connector scaffolds between the TALE array and the split deaminase: C40 at about 43 residues, C11 at 20 and C0 at 3. Both halves carry a scaffold, so the connector is varied on both sides and the check stays qualitative. C0 does not edit at any spacer length"
+      "notes": "Three connector scaffolds between the TALE array and the split deaminase: C40 at about 43 residues, C11 at 20 and C0 at 3. Both halves carry a scaffold, so the connector is varied on both sides. C0 does not edit at any spacer length"
     },
     {
       "key": "mi2025",
@@ -268,7 +269,7 @@
       "readout_class": "fret",
       "status": "confirmed",
       "entries_contributed": 0,
-      "notes": "Worm-like-chain fits across a glycine series give 4.5 angstrom at 33 percent glycine, 4.8 at 17 percent and 6.2 with none, reproducing Evers at 4.5. These bracket the xten class, for which no direct measurement is available, so that class is banded over 4.5 to 6.4 rather than pinned"
+      "notes": "Worm-like-chain fits across a glycine series give 4.5 \u00c5 at 33 percent glycine, 4.8 at 17 percent and 6.2 with none, reproducing Evers at 4.5. No direct measurement of XTEN persistence is available"
     },
     {
       "key": "xiang2025",

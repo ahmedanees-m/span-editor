@@ -1,10 +1,8 @@
 """The inverse problem: which tether puts the window where it is wanted.
 
-Given a target window, the model is run forward over a grid of candidate
-linkers and the candidates are ranked by how closely the predicted profile
-matches. The comparison that matters is against the modal linker, since
-reported constructs cluster on a few lengths and proposing the most common one
-already scores well against a loose tolerance.
+Given a target window, the model is run forward over a grid of candidate linkers
+and the candidates are ranked by how closely the predicted profile matches.
+Ranking is reported against the modal-linker baseline.
 """
 
 from __future__ import annotations

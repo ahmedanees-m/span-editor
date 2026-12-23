@@ -62,10 +62,9 @@ def bending_concentration(link_length: float, persistence: float) -> float:
 
     Discretising a worm-like chain into links of length b makes the tangent
     correlation decay as the mean bending cosine raised to the number of links.
-    Setting the kernel concentration to the ratio of persistence length to link
-    length would leave that decay too fast, and the chain measurably shorter
-    than the polymer it is meant to represent. The concentration is solved for
-    instead, so that one link decorrelates by exp(-b / lp).
+    Setting the concentration to the ratio of persistence length to link length
+    leaves that decay too fast, so it is solved for instead, such that one link
+    decorrelates by exp(-b / lp).
     """
     if persistence <= 0 or link_length <= 0:
         return 0.0
@@ -199,8 +198,7 @@ def sample_free_chain(
     blocked, when given, takes an array of points and returns which of them lie
     inside excluded volume. Chains that enter it are killed at the step where
     they do and replaced by resampling from those still alive, rather than being
-    grown to full length and discarded. Rejecting at the end wastes almost
-    everything once a chain has to thread a narrow channel.
+    grown to full length and discarded.
     """
     if n_links < 1:
         raise ValueError("n_links must be at least 1")
@@ -272,13 +270,10 @@ def sample_bridge(
     the remaining displacement, then reweighted by a Gaussian guide built from
     the Kratky-Porod end-to-end variance of the links still to be placed. The
     last link closes against a Gaussian of width closure_tolerance rather than a
-    delta, so a bridge that cannot close exactly is down-weighted instead of
+    delta, so a bridge that cannot close exactly is down-weighted rather than
     rejected outright.
 
     blocked, when given, kills a chain at the step it enters excluded volume.
-    That matters more here than for a free chain: the guide pulls toward the
-    straight line between the two pins, and when the protein sits across that
-    line every chain grown without the constraint is rejected at the end.
     """
     if n_links < 1:
         raise ValueError("n_links must be at least 1")

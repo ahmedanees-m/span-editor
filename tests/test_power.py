@@ -39,7 +39,7 @@ def test_design_rejects_unusable_settings():
 def test_comonotonic_null_leaves_no_discordant_pair():
     # One shared draw per entry with equal rates makes the two predictors agree
     # everywhere, so the paired difference is identically zero and no interval
-    # can reject. The zero rejection rate is arithmetic, not coverage.
+    # can reject.
     rng = np.random.default_rng(1)
     for _ in range(50):
         sums, _ = draw_trial(design(pairing=COMONOTONIC), 0.0, rng)

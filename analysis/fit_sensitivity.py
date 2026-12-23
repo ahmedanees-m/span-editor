@@ -78,9 +78,8 @@ def main(argv: list[str] | None = None) -> int:
         if not usable:
             continue
         # fit_parameters restricts to the fitting subset itself, so a subset that
-        # reaches wider is fitted by relabelling. The entry is replaced rather
-        # than mutated, since the corpus is read once and shared across subsets
-        # and marking an entry here would change which subset the next one sees.
+        # reaches wider is fitted by relabelling. The entry is replaced rather than
+        # mutated: the corpus is read once and shared across subsets.
         usable = [
             replace(
                 context,

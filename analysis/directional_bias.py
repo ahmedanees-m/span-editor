@@ -48,8 +48,7 @@ def report(label: str, values: list[float], clusters: list[str], unit: str) -> d
     }
     if len(groups) < 2:
         # A cluster bootstrap over one cluster resamples nothing and returns the
-        # point estimate as its own interval. Reporting that as an interval
-        # would be an error, so it is withheld.
+        # point estimate as its own interval, so no interval is reported.
         print(
             f"  {label:18s} n={array.size:2d}  mean {array.mean():+6.2f} {unit}  "
             f"one study, no interval"

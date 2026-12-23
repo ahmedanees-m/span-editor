@@ -50,9 +50,9 @@ def measure(
 
     # The folded body is separated from any terminal tail before anything is
     # measured. A residue lying further than tail_cutoff radii of gyration from
-    # the centroid is treated as tail: it behaves as flexible chain, so it
-    # belongs to the tether rather than to a rigid offset. The cutoff is applied
-    # twice so that a long tail cannot inflate the radius that defines it.
+    # the centroid is treated as tail and belongs to the tether rather than to a
+    # rigid offset. The cutoff is applied twice so a long tail cannot inflate
+    # the radius that defines it.
     body = alpha
     for _ in range(2):
         centroid = body.coord.mean(axis=0)

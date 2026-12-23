@@ -133,8 +133,7 @@ def test_every_composition_carries_a_reported_range():
 
 def test_the_ordered_classes_are_the_uncertain_ones():
     # Disordered chains are pinned to within a factor of one and a half.
-    # Polyproline spans nearly an order of magnitude across methods, so a single
-    # value would misstate what is known.
+    # Polyproline spans nearly an order of magnitude across methods.
     assigned = load_assigned_inputs(ROOT / "configs" / "assigned_inputs.yaml")
     assert assigned.compositions["xten"].spread_in_persistence < 2
     assert assigned.compositions["polyproline"].spread_in_persistence > 5

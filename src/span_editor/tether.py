@@ -39,12 +39,12 @@ class CompositionClass:
 
     persistence is in angstrom. departure_cone is the half-angle in degrees over
     which the direction of the first link is spread; a rigid linker leaves the
-    anchor in a direction set by backbone geometry that no structure resolves, so
-    it is given a wide cone and flagged rather than pinned to a guess.
+    anchor in a direction no structure resolves, so it is given a wide cone and
+    flagged.
 
     persistence_range gives the span of reported values. Where that span is
-    wide, as it is for the ordered classes, predictions are reported across it
-    rather than at the central value alone.
+    wide, predictions are reported across it rather than at the central value
+    alone.
     """
 
     name: str
@@ -89,16 +89,14 @@ class EffectorSpec:
     excluded volume, taken as the radius of gyration of the folded body.
 
     flexible_tail counts the residues between the fusion junction and the start
-    of the linker proper, whether they are disordered or resolved as an extended
-    tail running away from the fold. Either way they behave as flexible chain, so
-    they are added to the linker length rather than buried in a rigid offset.
-    Their composition is taken to be that of the linker, which is an
-    approximation.
+    of the linker proper, whether disordered or resolved as an extended tail.
+    They are added to the linker length rather than buried in a rigid offset,
+    and their composition is taken to be that of the linker.
 
-    A domain inserted into the editor leaves by its far junction and returns to
-    the protein. exit_offset points from the fusion junction to that far
-    junction, in the same frame as active_site_offset, and exit_tail counts the
-    flexible residues beyond it. Both are unset for a terminal fusion.
+    exit_offset points from the fusion junction to the far junction of an
+    inserted domain, in the same frame as active_site_offset, and exit_tail
+    counts the flexible residues beyond it. Both are unset for a terminal
+    fusion.
     """
 
     name: str
@@ -233,8 +231,7 @@ def _return_density(
     An inserted domain is held at both ends, so a conformation is worth what the
     return linker is worth at the separation it leaves. The end-to-end
     distribution is taken from the same sampler the tether uses rather than from
-    a Gaussian approximation, which is wrong in exactly the region that matters
-    here: a short return linker spends most of its weight near full extension.
+    a Gaussian approximation.
 
     Returned as bin edges and the density per unit volume in each bin, scaled to
     a peak of one. Separations past the contour length weigh nothing.
@@ -352,8 +349,8 @@ class TetherSampler:
         return active_site[keep], body_centre[keep], weights[keep]
 
     # The tether grows into open solvent away from the anchor rather than
-    # threading a channel, so rejecting whole chains is affordable here and the
-    # per-step constraint the substrate ensemble needs is not used.
+    # threading a channel, so whole chains are rejected here and the per-step
+    # constraint the substrate ensemble needs is not used.
 
     def sample(
         self,
@@ -371,11 +368,11 @@ class TetherSampler:
         sampled orientation, and conformations whose chain or effector body
         intersects the protein are dropped.
 
-        A closure makes the domain an insertion rather than a terminal fusion:
-        each conformation is then weighted by what its return linker is worth at
-        the separation it has to span, and conformations it cannot span at all
-        are dropped. The return path is not itself tested against the protein,
-        so the constraint is a bound on reach rather than a full treatment.
+        A closure makes the domain an insertion rather than a terminal fusion: each
+        conformation is weighted by what its return linker is worth at the
+        separation it has to span, and conformations it cannot span at all are
+        dropped. The return path is not itself tested against the protein, so the
+        constraint is a bound on reach.
         """
         composition = self.compositions.get(linker.composition)
         if composition is None:

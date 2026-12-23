@@ -1,8 +1,7 @@
 # Inputs that are assigned, not fitted.
 #
-# Each entry gives the value, its units, the span of reported values where one is
-# cited, and the source it is read from. Every assigned quantity in the model is
-# collected here so that all of them can be read in one place.
+# Each entry gives the value, its units, the span of reported values where one
+# is cited, and the source it is read from.
 
 linker_compositions:
   # persistence and rise are in angstrom. range gives the span of reported
@@ -83,8 +82,7 @@ effectors:
   # active_site_offset runs from the fusion junction to the catalytic centre, in
   # the effector's own frame, in angstrom. Only its magnitude reaches the
   # prediction, because a flexible linker leaves the domain rotationally
-  # decorrelated from the anchor and the orientation is sampled uniformly. The
-  # direction is kept for a future rigid-linker treatment.
+  # decorrelated from the anchor and the orientation is sampled uniformly.
   #
   # The junction is the last residue of the folded body, not the last residue
   # modelled. Residues beyond it, whether disordered or resolved as an extended
@@ -371,13 +369,11 @@ structure_geometry:
     occluding_chains: []
     note: >-
       SaCas9 with sgRNA and target DNA. The displaced strand is only eight
-      nucleotides of PAM duplex, so this file cannot pin a substrate ensemble
-      and a fuller SaCas9 R-loop structure is needed.
+      nucleotides of PAM duplex, so this file cannot pin a substrate ensemble.
 
-# Architectures that alter the Cas protein itself. Removing a domain from the
-# occupancy map is the whole of the change: the volume it filled becomes
-# available and nothing else moves, so a predicted difference in the window
-# comes from steric relief alone and nothing is refitted.
+# Architectures that alter the Cas protein itself. A removed domain is dropped
+# from the occupancy map and nothing else moves, so a predicted difference in
+# the window comes from steric relief alone. Nothing is refitted.
 scaffold_variants:
   delta_hnh:
     remove:
@@ -406,13 +402,10 @@ structures:
   nme2cas9: null
   iscb: null
 
-# The pose of the effector resolved in this structure is a necessary condition
-# on the model, never a calibration target. Tuning the capture volume until the
-# observed pose fell inside it would calibrate the null on the one architecture
-# declared not to be null.
 # Distances measured in 6VPC between the engaged nucleotide and the catalytic
-# centre. They set what a capture radius has to mean when it is applied to a
-# strand path that has not engaged.
+# centre. They set what a capture radius means when it is applied to a strand
+# path that has not engaged. The resolved pose is a necessary condition on the
+# model, not a calibration target.
 capture_criterion:
   structure: 6VPC
   engaged_sugar_to_catalytic_centre: 6.75    # angstrom, residue 26 C1' to the zinc
@@ -437,65 +430,33 @@ falsification_check:
 substrate_rise: 6.3           # angstrom per nucleotide of displaced strand
 
 # How loosely to believe a coordinate for a nucleotide inside the R-loop bubble.
+# A nucleotide in the bubble is single-stranded, so sampled conformations are
+# weighted by how closely they pass the resolved positions rather than held at
+# them. Zero holds them as anchors instead, which is the reported setting;
+# analysis/leave_one_out.py then drops the anchor at every position it scores.
 #
-# Such a nucleotide is single-stranded, so it is not held where the deposition
-# found it, but the coordinate is still evidence about the path the strand takes
-# and discarding it replaces a measurement with a free bridge. Sampled
-# conformations are therefore weighted by how closely they pass the resolved
-# positions, with this spread.
-#
-# Zero ignores the coordinates and samples a free bridge. Pinning is the other
-# extreme, expressed by declaring no bubble at all, which is what the first
-# earlier treatment did, and what makes the ensemble do different amounts of work for
-# different structures.
-#
-# Nothing in between is both informative and even-handed, and the reason is
-# measured rather than argued. Weighting is applied after the chains are
-# sampled, so following the resolved positions is rare and gets rarer the
-# longer the bubble. The usable fraction of the sample, for the two structures
-# the corpus turns on:
+# Weighting is applied after the chains are sampled, so the usable fraction of
+# the sample falls as the spread tightens:
 #
 #   spread 24    5F9R 1.8 per cent    6I1K 23.7 per cent
 #   spread 48    5F9R 39.0            6I1K 38.0
 #   spread 0     5F9R 43.5            6I1K 40.7
 #
-# and raising the chain count does not close the gap at 24, which stays at 2.7
-# against 24.1. So a tolerance tight enough to use the coordinates puts the two
-# structures on quite different statistical footing, which is the fault the
-# whole bubble treatment exists to remove.
-#
-# 48 is therefore the tightest setting that keeps them level, and it is set
-# here for that reason and not because the coordinates deserve so little
-# weight. Using them properly needs the sampler to steer through them rather
-# than be reweighted afterwards, which is the same distinction that forced
-# excluded volume into chain growth, and it is not implemented.
-# Not in use. Resolved nucleotides are anchors again, and leave-one-out
-# scoring is what keeps that fair: analysis/leave_one_out.py drops the anchor
-# at every position it scores, so no position answers for itself. The
-# reweighting below stays for the sensitivity analysis that measured it.
+# At 24 the two structures are left on different footing, and raising the chain
+# count does not close the gap: 2.7 against 24.1. The range below is carried for
+# the sensitivity analysis, 48 being the tightest spread that keeps them level.
 observed_spread: 0.0
 observed_spread_range: [48.0, 96.0]
 
-# How far the displaced strand may stray from the protein it was unwound from.
+# How far the displaced strand may stray from the protein it was unwound from,
+# as a distance from the nearest occupied sphere. It reads no deposited
+# coordinate, so it applies to every structure alike.
 #
-# The occupancy map only repelled until now, so nothing stopped an unconstrained
-# bubble spreading out into solvent, and a nineteen-nucleotide one spreads far
-# enough to reach most of the protospacer whatever the tether does. That showed
-# up as a predicted window with the right mode and far too fat a PAM-proximal
-# tail.
-#
-# The physical statement is that the strand runs along the surface. It is set as
-# a distance from the nearest occupied sphere, applies to every structure by
-# construction, and uses no deposited coordinate, which is what the tolerance on
-# resolved coordinates could not manage.
-#
-# analysis/confinement_check.py asks whether a confined ensemble reproduces the
-# strand path 5F9R resolves without being told it, which is what decides whether
-# this is physics or another dial.
-# Measured to be non-binding and left off. The strand already runs within 2 to
-# 4 angstrom of the nearest sphere without being told to, so a band along the
-# surface excludes nothing. Its excess freedom is tangential, sliding along
-# the surface, which no radial constraint reaches.
+# Zero, the reported setting: the strand already runs within 2 to 4 angstrom of
+# the nearest sphere, so a band along the surface excludes nothing, and the
+# freedom that remains is tangential, which no radial constraint reaches.
+# analysis/confinement_check.py tests whether a confined ensemble reproduces the
+# strand path 5F9R resolves.
 surface_distance: 0.0
 surface_distance_range: [8.0, 20.0]
 

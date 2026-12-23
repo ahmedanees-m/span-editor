@@ -175,26 +175,16 @@ class SubstrateEnsemble:
     the coordinate the deposition gives it. Nucleotides inside the R-loop bubble
     are not held, and are sampled between the anchors that bound it.
 
-    A bubble nucleotide the deposition nonetheless resolves is neither free nor
-    fixed. The coordinate is evidence about where the strand runs, and throwing
-    it away replaces measurement with a free bridge; but holding the nucleotide
-    at it gives a single-stranded base no conformational freedom, and how much
-    of the bubble a deposition orders differs between structures, so pinning
-    makes the ensemble do different amounts of work for different orthologs.
+    observed carries the coordinates of bubble nucleotides a deposition resolves
+    and observed_spread says how loosely to believe them. A sampled conformation
+    is weighted by how close it passes to each, so the spread interpolates
+    between pinning at zero and a free bridge as it grows. It is an assigned
+    input and results are reported across its range.
 
-    observed carries those coordinates and observed_spread says how loosely to
-    believe them. A sampled conformation is weighted by how close it passes to
-    each of them, so the spread interpolates between the two treatments: at zero
-    it recovers pinning, and as it grows the observation stops constraining
-    anything and the bubble is a free bridge. It is an assigned input and results
-    are reported across its range.
+    surface_distance confines the strand to a band along the protein.
 
-    surface_distance confines the strand to a band along the protein. Without it
-    the ensemble only repels, and a long bubble spreads far enough to reach most
-    of the protospacer whatever the tether does.
-
-    anchor_jitter is separate and applies to the pairing-held anchors, and is a
-    diagnostic rather than part of the model.
+    anchor_jitter applies to the pairing-held anchors and is a diagnostic rather
+    than part of the model.
     """
 
     anchors: list[StrandAnchor]
@@ -224,11 +214,9 @@ class SubstrateEnsemble:
         for anchor in self.anchors:
             position = np.asarray(anchor.position, dtype=float)
             if self.anchor_jitter <= 0:
-                # A nucleotide the deposition resolves is one point, not a
-                # thousand copies of one point. Carrying it once is the same
-                # distribution and makes every pairwise sum against it cheaper
-                # by the sample count, which matters where most of the strand is
-                # resolved.
+                # A resolved nucleotide is carried once rather than as n_samples
+                # copies of one point. The distribution is the same and every
+                # pairwise sum against it is cheaper by the sample count.
                 self._clouds[anchor.index] = (position[None, :], np.ones(1))
                 continue
             cloud = np.tile(position, (self.n_samples, 1))
@@ -316,21 +304,14 @@ class SubstrateEnsemble:
     def _blocked(self, origin: np.ndarray):
         """Predicate the chain sampler uses to kill a step it may not take.
 
-        Two things rule a step out. It may enter the protein, and it may leave
-        the protein behind: the displaced strand of an R-loop runs along the
-        surface it was unwound from rather than out into solvent, and a chain
-        that wanders off has stopped being a model of it.
+        Two things rule a step out: entering the protein, and leaving the protein
+        behind, since the displaced strand of an R-loop runs along the surface it was
+        unwound from. Confinement is stated as a distance from the nearest occupied
+        sphere and applies to every structure identically.
 
-        Only the first was applied until now, so the ensemble repelled and never
-        confined, and an unconstrained bubble spread far enough to reach most of
-        the protospacer. Confinement is stated as a distance from the nearest
-        occupied sphere and applies to every structure identically, which is
-        what a repulsion-only ensemble could not do.
-
-        Applying both during growth rather than as a filter afterwards is what
-        makes a bridge across a protein feasible at all: the guide pulls toward
-        the straight line between the pins, and where that line passes through
-        the protein every chain grown without the constraint is discarded.
+        Both are applied during growth rather than as a filter afterwards. The guide
+        pulls toward the straight line between the pins, and where that line passes
+        through the protein every chain grown without the constraint is discarded.
         """
         if self.occupancy is None:
             return None

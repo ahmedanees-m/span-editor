@@ -177,7 +177,7 @@
       "predicted_shift": 6,
       "still_differing": [
         "construct name",
-        "deaminase"
+        "insertion geometry (return linker)"
       ],
       "from_site": "n_terminal",
       "to_site": "pi_amino",

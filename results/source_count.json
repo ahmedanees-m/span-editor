@@ -1,8 +1,9 @@
 {
   "architecture_by_readout": {
-    "amplicon_sequencing": 11,
+    "amplicon_sequencing": 10,
     "functional_selection": 2,
     "in_vitro_deamination": 1,
+    "not_applicable": 1,
     "plant_system": 1,
     "sanger_deconvolution": 1
   },
@@ -58,11 +59,11 @@
     "abenw1_2026": "outside_the_model",
     "iscb_family": "no_structure",
     "koblan2018": "no_tether_variation",
-    "kuang2021": "not_open_access",
-    "li2018": "not_open_access",
+    "kuang2021": "no_primary_data",
+    "li2018": "no_tether_variation",
     "nme2inlay2023": "insertion_residues_unavailable",
     "plantcomm2023": "linker_lengths_unavailable",
-    "shi2026": "not_open_access",
+    "shi2026": "linker_composition_unavailable",
     "tan2020": "effector_geometry_missing",
     "zhao2022": "outside_the_model"
   }

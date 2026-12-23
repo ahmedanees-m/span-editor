@@ -55,8 +55,7 @@ make motif robustness band depositions # sensitivity to the assigned inputs
 ```
 
 `Makefile` lists every target, and each script accepts `--help` for its own
-options. Results are written to `results/` as JSON. The figures are produced by
-`make geometry scene`.
+options. Results are written to `results/` as JSON.
 
 ## Model
 

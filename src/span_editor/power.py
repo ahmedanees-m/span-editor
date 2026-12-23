@@ -1,23 +1,12 @@
 """What margin the corpus can resolve, given the number of source studies.
 
-Entries cluster by laboratory, study, deaminase and scaffold, so the
-resampling unit is the study and not the architecture. With around ten
-independent clusters the interval on a paired difference in window-position
-accuracy is wide, and this module exists to find out how wide before anything is
-built on it.
-
-Two pairing schemes are simulated and they bracket the answer.
-
-Under comonotonic pairing the predictors are scored against one shared draw per
-entry, so the stronger hits wherever the weaker does and paired differences are
-zero or one, never minus one. That is the most favourable dependence a
-comparison can have. It is also a degenerate null: at zero margin the predictors
-agree everywhere, the paired difference is identically zero, and a rejection
-rate of zero there is arithmetic rather than coverage.
-
-Under independent pairing the predictors are drawn separately at the same rate.
-Discordant pairs occur in both directions, so the difference has variance and the
-interval can be calibrated against the nominal level.
+The resampling unit is the source study rather than the architecture. Two
+pairing schemes are simulated. Under comonotonic pairing the predictors are
+scored against one shared draw per entry, so paired differences are zero or one;
+at zero margin the difference is identically zero and the null is degenerate.
+Under independent pairing the predictors are drawn separately at the same rate,
+so discordant pairs occur in both directions and the interval can be calibrated
+against the nominal level.
 """
 
 from __future__ import annotations
@@ -146,11 +135,10 @@ def wild_cluster_rejects(
 ) -> bool:
     """Wild cluster bootstrap of the studentised mean, with the null imposed.
 
-    The percentile bootstrap rejects too often when clusters are few, which is
-    the regime this corpus sits in. Studentising each resample by its own
-    cluster-robust standard error restores the size of the test. The rule here
-    is the one the evaluation uses: the interval either excludes zero or does
-    not.
+    The percentile bootstrap rejects too often when clusters are few.
+    Studentising each resample by its own cluster-robust standard error restores
+    the size of the test. The rule here is the one the evaluation uses: the
+    interval either excludes zero or does not.
     """
     lower, upper = wild_cluster_interval(
         difference_sums, sizes, n_bootstrap, level, seed=int(rng.integers(0, 2**32))

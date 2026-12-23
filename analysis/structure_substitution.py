@@ -1,23 +1,11 @@
-"""How much of the SpCas9 result is a property of the deposition it is read from.
+"""Attachment-site geometry across deposited complexes of the same protein.
 
-The model reads three things from a structure: the anchor frame of the residue
-the effector is fused to, the excluded volume of the protein, and the nucleotides
-of the displaced strand that are held by base pairing. All three are properties
-of one file as much as of the protein, so what they imply is tested against
-every other deposited complex of the same protein.
-
-This compares every cached SpCas9 complex against the one in use. Each is
-superposed on the shared protein core, and three quantities are reported: the
-deviation of the core, the displacement of each attachment site the model
-anchors on, and the change in distance from each attachment site to each
-protospacer position where both files resolve the displaced strand there. The
-first two need no R-loop at all, so they bound the substitution across every
-deposition. The third is available only where the strand is resolved in common.
-
-Depositions resolve different amounts of the displaced strand. One that resolves
-less does not thereby disagree; it pins fewer positions and predicts more of
-them. Which positions each file resolves is therefore reported alongside, so the
-comparison is read against what each file can actually say.
+Superposes every cached SpCas9 complex on the one in use and reports the
+deviation of the shared core, the displacement of each attachment site, and the
+change in distance from each attachment site to each protospacer position where
+both files resolve the displaced strand. The first two quantities need no
+R-loop; the third is available only where the strand is resolved in common, so
+the positions each file resolves are reported alongside.
 """
 
 from __future__ import annotations

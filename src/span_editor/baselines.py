@@ -1,13 +1,8 @@
 """Baselines against which the model is scored.
 
-All five are implemented before the model is evaluated. Every hypothesis
-threshold is a margin over the marginal baseline, so the marginal case is not a
-formality: an absolute hit rate can look high while measuring nothing, because
-most SpCas9 editors peak in a narrow band of protospacer positions.
-
-Distance-plus-sterics is the real competitor. It is the logic used for TALE
-systems, transposed to an R-loop substrate, and it is given the same
-opportunity to fit as the model itself.
+Every hypothesis threshold is a margin over the marginal baseline. The
+distance-plus-sterics baseline is the logic used for TALE systems transposed to
+an R-loop substrate, and is given the same opportunity to fit as the model.
 """
 
 from __future__ import annotations
@@ -111,22 +106,14 @@ class SubstrateOnlyBaseline(Baseline):
 class DistanceStericsBaseline(Baseline):
     """Distance from the anchor to each position, with steric exclusion.
 
-    This is the real competitor: the logic used for TALE systems, transposed to
-    an R-loop substrate. The effector is a point at a distance from the anchor
-    rather than a sampled ensemble, and a nucleotide is edited when it sits at
-    that distance.
+    The logic used for TALE systems, transposed to an R-loop substrate. The
+    effector is a point at a distance from the anchor rather than a sampled
+    ensemble, and a nucleotide is edited when it sits at that distance.
 
-    A one-sided rule, asking only whether a nucleotide falls within a fitted
-    reach, would not be a fair competitor: everything inside the reach ties at
-    the top, so the profile is a plateau rather than a window and its mode is
-    the midpoint of the plateau rather than a prediction.
-
-    A distance rule places the effector at a distance, so the band is two-sided
-    and its width is fitted alongside its centre. Three quantities are fitted
-    here, the reach, the width and the link, which is what the model itself
-    gets. A width factor of one recovers the old one-sided rule exactly, so the
-    earlier behaviour is inside this search space and the change can only help
-    the baseline.
+    The band is two-sided, so its width is fitted alongside its centre. Three
+    quantities are fitted here, the reach, the width and the link, matching the
+    count the model itself carries. A width factor of one recovers a one-sided
+    reach rule exactly.
     """
 
     name = "distance_sterics"

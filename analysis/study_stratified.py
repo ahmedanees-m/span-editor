@@ -1,15 +1,8 @@
 """Hit rates stratified by source study, and the margin with each study removed.
 
-The corpus is concentrated: one study supplies 26 of the 41 scored entries and
-every architecture in it peaks at position 5 or 6. A rate taken over the pooled
-corpus therefore reports that concentration as much as it reports the model. This
-script separates the two by giving the rate study by study, by removing each
-study in turn and recomputing the margin over the marginal baseline, and by
-reporting the profile set with the two entries the parameters were fitted on
-taken out of the denominator.
-
-Modes come from the leave-one-out run, where each position is scored with its own
-deposited coordinate withheld.
+Reports the rate study by study, the margin over the marginal baseline with each
+study removed in turn, and the profile set with the two fitted entries taken out
+of the denominator. Modes come from the leave-one-out run.
 """
 
 from __future__ import annotations

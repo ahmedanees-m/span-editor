@@ -1,21 +1,11 @@
 """Fitting the three parameters on profile shape.
 
-Mode is invariant under any monotone link, so fitting on mode accuracy would
-leave the link parameter with nothing to identify it while still adding
-flexibility downstream. Capture radius and link steepness are degenerate against
-a mode-only objective for the same reason: a larger radius raises every
-occupancy and a shallower link absorbs it. Fitting therefore runs on full
-per-position profile shape, and mode is kept for the held-out claims.
-
-Only the flexibility of the displaced strand forces the substrate ensemble to be
-rebuilt. The capture radius and the link are swept from a single pass over the
-pairwise distances.
-
-Sources report editing on whatever scale they use, so profiles are compared as
-shapes. How that scale is removed matters more than it looks: dividing by the
-peak biases the fitted link toward the linear end, because the peak is a single
-order statistic. Solving for the multiplicative constant in closed form uses
-every position instead and removes the bias, which is why it is the default.
+Fitting runs on full per-position profile shape rather than on mode, which is
+invariant under any monotone link and leaves the link steepness and the capture
+radius unidentified. Only the flexibility of the displaced strand forces the
+substrate ensemble to be rebuilt; the capture radius and the link are swept from
+a single pass over the pairwise distances. Profiles are compared as shapes, with
+the multiplicative constant solved in closed form over every position.
 """
 
 from __future__ import annotations
@@ -46,20 +36,11 @@ SCALES = (PEAK_SCALE, LEAST_SQUARES_SCALE)
 def shape_loss(predicted: np.ndarray, observed: np.ndarray, scale: str) -> np.ndarray:
     """Squared error between a predicted profile and an observed one, up to scale.
 
-    Profiles are compared as shapes because sources report editing on whatever
-    scale they use. Two ways of removing that scale are available.
-
-    Dividing by the peak is the obvious one and is what reading a window off a
-    source figure amounts to. It is also biased: the observed peak is one
-    order statistic and noise inflates it, so every other point is pushed down
-    and the profile looks flatter than it is.
-
-    Solving for the multiplicative constant that minimises the squared error
-    uses every position rather than one, and removes that bias. It is the same
-    operation done better, not an extra fitted quantity: the constant is
-    determined in closed form per entry and never carried between entries, so it
-    adds nothing to the parameter count and nothing that could travel from the
-    training subset to a held-out architecture.
+    Profiles are compared as shapes, since sources report editing on whatever
+    scale they use. Two ways of removing that scale are available: dividing by
+    the peak, and solving for the multiplicative constant that minimises the
+    squared error. The constant is determined in closed form per entry and never
+    carried between entries, so it adds nothing to the parameter count.
 
     predicted has shape (positions, candidates); observed has shape (positions,).
     """

@@ -187,16 +187,15 @@ def read_deposited_register(
 ) -> Mapping:
     """Take the register from the deposited numbering and check it three ways.
 
-    Some depositions pair the guide with a displaced strand that is not
-    complementary to the target strand, so that the R-loop cannot re-anneal
-    during crystallisation. The spacer then cannot be aligned against it and the
-    register has to come from the numbering the depositors used, which places
-    protospacer position 1 at author residue 1.
+    Where a deposition pairs the guide with a displaced strand that is not
+    complementary to the target strand, the spacer cannot be aligned against it
+    and the register comes from the author numbering, which places protospacer
+    position 1 at author residue 1.
 
-    Three checks stand in for the alignment. The nucleotides immediately beyond
-    residue 1 must read as the family PAM. The residues on the PAM side must sit
+    Three checks stand in for the alignment: the nucleotides immediately beyond
+    residue 1 must read as the family PAM; the residues on the PAM side must sit
     at base-pairing distance from the target strand while the protospacer
-    residues do not, and the strand must re-anneal again beyond the R-loop.
+    residues do not; and the strand must re-anneal beyond the R-loop.
     """
     path = Path(structure_dir) / f"{accession}.cif.gz"
     block = read_block(path)

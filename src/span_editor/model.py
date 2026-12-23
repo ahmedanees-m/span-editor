@@ -75,11 +75,10 @@ class ArchitectureContext:
     ) -> SubstrateEnsemble:
         """The displaced strand, optionally with a further sphere in its way.
 
-        A domain fused to a terminus sits outside the R-loop and the strand
-        never meets it. A domain inserted in place of one the editor used to
-        carry sits inside the cavity the strand has to cross, so it obstructs
-        the substrate as much as the protein does. Leaving it out would open a
-        volume the construct does not actually open.
+        A domain fused to a terminus sits outside the R-loop and the strand never
+        meets it. A domain inserted in place of one the editor used to carry sits
+        inside the cavity the strand has to cross, so it obstructs the substrate as
+        much as the protein does and is included here.
         """
         centre = None if obstacle is None else np.round(np.asarray(obstacle[0], float), 3)
         key = (
@@ -118,16 +117,13 @@ class ArchitectureContext:
     ) -> SubstrateEnsemble:
         """The ensemble built without the anchor at one position.
 
-        Scoring a position against an ensemble that was told where that position
-        is measures the deposition, not the model. Dropping the anchor and
-        letting the polymer interpolate it from its neighbours makes the value at
-        that position a prediction, while everything the structure genuinely
-        determines elsewhere is kept.
+        Dropping the anchor and letting the polymer interpolate the position from
+        its neighbours makes the value there a prediction rather than a reading of
+        the deposition, while what the structure determines elsewhere is kept.
 
-        Applied at every scored position in turn this is a leave-one-out
-        profile, and it is the only construction under which two orthologs whose
-        depositions resolve different amounts of the strand are compared on the
-        same terms.
+        Applied at every scored position in turn this is a leave-one-out profile,
+        and it puts two orthologs whose depositions resolve different amounts of the
+        strand on the same terms.
         """
         key = ("loo", int(index), round(float(persistence), 6), round(float(anchor_jitter), 3))
         if key not in self._ensembles:
@@ -168,11 +164,9 @@ class SpanModel:
     ) -> Profile:
         """A profile in which no position was scored against its own coordinate.
 
-        One ensemble is built per scored position, without that position's
-        anchor. It costs as many ensembles as there are positions and it is the
-        construction that makes the comparison between orthologs mean what it
-        claims, since a deposition that resolves most of its bubble no longer
-        gets to answer for the positions being scored.
+        One ensemble is built per scored position, without that position's anchor.
+        It costs as many ensembles as there are positions, and it puts orthologs
+        whose depositions resolve different amounts of the bubble on the same terms.
         """
         field_ = self.sampler.sample(
             linker=context.entry.linker,
@@ -182,12 +176,10 @@ class SpanModel:
             structure_id=context.entry.structure_id or "none",
             closure=context.closure,
         )
-        # Dropping an anchor that has no anchor on one side of it does not leave
-        # the position to be interpolated, it leaves the strand unbounded from
-        # there on, and an unbounded overhang is a weaker constraint than every
-        # other position gets rather than a fair one. Only interior anchors are
-        # dropped; a position that was never an anchor was never read, so its
-        # ensemble is the ordinary one.
+        # Dropping an anchor with no anchor on one side leaves the strand unbounded
+        # from there on rather than interpolated, which is a weaker constraint than
+        # other positions get. Only interior anchors are dropped; a position that
+        # was never an anchor was never read, so its ensemble is the ordinary one.
         anchored = sorted(anchor.index for anchor in context.strand_anchors)
         interior = set(anchored[1:-1]) if len(anchored) > 2 else set()
 
@@ -207,9 +199,8 @@ class SpanModel:
             except ValueError:
                 # Dropping this anchor can leave its neighbours further apart
                 # than the chain between them can reach, which happens where the
-                # deposition has a gap. Stretching the rise to make it fit would
-                # be tuning a physical constant to a sampling convenience, so the
-                # position is reported as unscoreable instead.
+                # deposition has a gap. The position is reported as unscoreable
+                # rather than stretching the rise to fit.
                 values[slot] = np.nan
                 capture[slot] = np.nan
                 continue

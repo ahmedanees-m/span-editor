@@ -14,7 +14,7 @@
        substrate ensemble, because the deaminase is what orders the
        PAM-distal nucleotides there
 5CZZ   SaCas9 with sgRNA and target DNA. The displaced strand is eight
-       nucleotides of PAM duplex, so a fuller SaCas9 R-loop is still needed
+       nucleotides of PAM duplex
 4UN3   SpCas9 bound to PAM-containing DNA
 4OO8   SpCas9 with guide RNA and target DNA; target strand only, no displaced
        strand

@@ -1,25 +1,16 @@
 """Scoring, margins and the cluster bootstrap.
 
-Entries cluster by laboratory, study, deaminase and scaffold, so every
-interval is taken by resampling source studies rather than architectures.
-Thresholds are margins over the marginal baseline, not absolute hit rates: most
-SpCas9 editors peak in a narrow band of positions, so a high absolute hit rate
-can be had for nothing.
+Intervals are taken by resampling source studies rather than architectures.
+Thresholds are margins over the marginal baseline. For Cas12a, which the
+marginal baseline cannot relocate, predictions are also reported in distance
+from the PAM as well as in protospacer index.
 
-Cas12a is the exception. The marginal baseline cannot relocate a window, so an
-absolute criterion there is self-justifying, and predictions are reported in
-distance from the PAM as well as in protospacer index.
-
-Two interval constructions are available and they do not agree at the cluster
-counts this corpus supplies. The percentile bootstrap resamples whole clusters
-and takes quantiles of the estimate; it rejects a true null about twice as often
-as it should at nine clusters. The wild cluster bootstrap gives Rademacher signs
-to the cluster residuals and studentises each resample by its own cluster-robust
-standard error; it holds its size from six clusters upward, at the cost of a
-wider interval. The wild construction is the default.
-
-Imposing the null and inverting the resulting test, which is the usual advice
-for few clusters, does not work for this estimand. See saturation_statistic.
+Two interval constructions are available. The percentile bootstrap resamples
+whole clusters and takes quantiles of the estimate. The wild cluster bootstrap
+gives Rademacher signs to the cluster residuals and studentises each resample by
+its own cluster-robust standard error; it holds its size from six clusters
+upward and is the default. Imposing the null and inverting the resulting test
+does not work for this estimand; see saturation_statistic.
 """
 
 from __future__ import annotations
@@ -164,8 +155,8 @@ def saturation_statistic(sizes: np.ndarray) -> float:
     squared cluster sizes, which is the root of the cluster count when clusters
     are equal. Inverting the null-imposed test therefore returns unbounded sets
     whenever that limit is not extreme against the bootstrap reference
-    distribution, which at nine clusters it usually is not. The interval below
-    fixes the residuals at the estimate instead, which keeps it finite.
+    distribution. The interval below fixes the residuals at the estimate
+    instead, which keeps it finite.
     """
     total = float(np.sum(sizes))
     scale = float(np.sqrt(np.sum(np.asarray(sizes, dtype=float) ** 2)))

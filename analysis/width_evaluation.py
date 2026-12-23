@@ -1,20 +1,10 @@
 """Window width scored on its own, separately from window position.
 
-Position and width are different claims and the corpus supports them to
-different degrees. Position survives any monotone link; width does not, and the
-parameter that governs it is the least constrained of the three. This script
-reports width alone: the signed error per entry, the mean absolute error by set
-and by family, and a cluster interval wherever more than one study contributes.
-
-Widths are read at the same threshold the main analysis uses. A reported window
-given as a range contributes its span; a per-position profile contributes the run
-around its peak above the threshold.
-
-Both scoring conventions are reported. Window position is scored with each
-substrate position's own coordinate withheld, and width is reported the same way
-here so that the two claims rest on the same construction. The held convention,
-in which every resolved coordinate is kept, is carried alongside because the
-submitted version reported width that way.
+Reports the signed error per entry, the mean absolute error by set and by
+family, and a cluster interval wherever more than one study contributes. Widths
+are read at the threshold the main analysis uses: a reported range contributes
+its span, a per-position profile the run around its peak. Both substrate
+conventions are reported, withheld-coordinate and held.
 """
 
 from __future__ import annotations
