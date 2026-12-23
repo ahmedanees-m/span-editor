@@ -159,9 +159,8 @@ To cite the work, cite the paper:
 
 To cite the software, cite the concept DOI
 [10.5281/zenodo.22736737](https://doi.org/10.5281/zenodo.22736737), which
-resolves to whichever version is current, or the DOI of the version used.
-`CITATION.cff` carries both in machine-readable form, with the paper as the
-preferred citation.
+resolves to whichever version is current. `CITATION.cff` carries it in
+machine-readable form, with the paper as the preferred citation.
 
 ## Licence
 
